@@ -1,0 +1,1 @@
+{"uuid":"594b756a-578e-4dd1-a5c6-ec5c644764d4","name":"Qubetics API Automation Suite","children":["db10d209-5313-4e2a-986b-3b75ed2ecc22"],"befores":[{"name":"setUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1769602279809,"stop":1769602280417}],"afters":[],"start":1769602279789,"stop":1769602286046}
