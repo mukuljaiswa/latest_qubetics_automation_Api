@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  api-automation:
+    build: .
+    image: qubetics-automation
+    environment:
+      - EMAIL_SENDER=${EMAIL_SENDER}
+      - EMAIL_PASSWORD=${EMAIL_PASSWORD}
+      - EMAIL_RECIPIENTS=${EMAIL_RECIPIENTS}
+      - GOOGLE_CHAT_WEBHOOK=${GOOGLE_CHAT_WEBHOOK}
+    volumes:
+      - ./target:/app/target
+      - ./allure-results:/app/allure-results
+    # Optional: Run tests and generate report
+    command: mvn clean test

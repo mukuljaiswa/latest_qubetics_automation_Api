@@ -26,7 +26,7 @@ public class ExplorerApiTest extends BaseTest {
     @Test(description = "Verify Graph TPS API")
     public void testGraphTPS() {
         Map<String, Object> params = new HashMap<>();
-        params.put("interval", "7");
+        params.put("interval", "30");
         params.put("time", "daily");
 
         Response response = RequestUtil.get(ExplorerEndpoints.GRAPH_TPS, params);

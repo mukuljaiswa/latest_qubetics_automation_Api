@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="4.399" tests="14" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="5.491" tests="14" errors="0" skipped="0" failures="0">
   <properties>
-    <property name="java.specification.version" value="25"/>
+    <property name="java.specification.version" value="17"/>
     <property name="sun.jnu.encoding" value="UTF-8"/>
     <property name="java.class.path" value="/data/Antigravity/Qubetics API Automation/target/test-classes:/data/Antigravity/Qubetics API Automation/target/classes:/home/user/.m2/repository/io/rest-assured/rest-assured/5.3.2/rest-assured-5.3.2.jar:/home/user/.m2/repository/org/apache/groovy/groovy/4.0.11/groovy-4.0.11.jar:/home/user/.m2/repository/org/apache/groovy/groovy-xml/4.0.11/groovy-xml-4.0.11.jar:/home/user/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/home/user/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/home/user/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/home/user/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/home/user/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/home/user/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/home/user/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/home/user/.m2/repository/io/rest-assured/json-path/5.3.2/json-path-5.3.2.jar:/home/user/.m2/repository/org/apache/groovy/groovy-json/4.0.11/groovy-json-4.0.11.jar:/home/user/.m2/repository/io/rest-assured/rest-assured-common/5.3.2/rest-assured-common-5.3.2.jar:/home/user/.m2/repository/io/rest-assured/xml-path/5.3.2/xml-path-5.3.2.jar:/home/user/.m2/repository/org/apache/commons/commons-lang3/3.11/commons-lang3-3.11.jar:/home/user/.m2/repository/org/testng/testng/7.8.0/testng-7.8.0.jar:/home/user/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/home/user/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/home/user/.m2/repository/org/webjars/jquery/3.6.1/jquery-3.6.1.jar:/home/user/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.15.2/jackson-databind-2.15.2.jar:/home/user/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.15.2/jackson-annotations-2.15.2.jar:/home/user/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.15.2/jackson-core-2.15.2.jar:/home/user/.m2/repository/org/apache/logging/log4j/log4j-core/2.20.0/log4j-core-2.20.0.jar:/home/user/.m2/repository/org/apache/logging/log4j/log4j-api/2.20.0/log4j-api-2.20.0.jar:/home/user/.m2/repository/io/qameta/allure/allure-rest-assured/2.24.0/allure-rest-assured-2.24.0.jar:/home/user/.m2/repository/io/qameta/allure/allure-attachments/2.24.0/allure-attachments-2.24.0.jar:/home/user/.m2/repository/org/freemarker/freemarker/2.3.31/freemarker-2.3.31.jar:/home/user/.m2/repository/io/qameta/allure/allure-testng/2.24.0/allure-testng-2.24.0.jar:/home/user/.m2/repository/io/qameta/allure/allure-java-commons/2.24.0/allure-java-commons-2.24.0.jar:/home/user/.m2/repository/io/qameta/allure/allure-model/2.24.0/allure-model-2.24.0.jar:/home/user/.m2/repository/io/qameta/allure/allure-test-filter/2.24.0/allure-test-filter-2.24.0.jar:"/>
     <property name="java.vm.vendor" value="Ubuntu"/>
@@ -9,62 +9,61 @@
     <property name="java.vendor.url" value="https://ubuntu.com/"/>
     <property name="user.timezone" value="Asia/Kolkata"/>
     <property name="os.name" value="Linux"/>
-    <property name="java.vm.specification.version" value="25"/>
+    <property name="java.vm.specification.version" value="17"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="US"/>
-    <property name="sun.boot.library.path" value="/usr/lib/jvm/java-25-openjdk-amd64/lib"/>
-    <property name="sun.java.command" value="/data/Antigravity/Qubetics API Automation/target/surefire/surefirebooter-20260204100552134_3.jar /data/Antigravity/Qubetics API Automation/target/surefire 2026-02-04T10-05-52_089-jvmRun1 surefire-20260204100552134_1tmp surefire_0-20260204100552134_2tmp"/>
+    <property name="sun.boot.library.path" value="/usr/lib/jvm/java-17-openjdk-amd64/lib"/>
+    <property name="sun.java.command" value="/data/Antigravity/Qubetics API Automation/target/surefire/surefirebooter-20260407015544906_3.jar /data/Antigravity/Qubetics API Automation/target/surefire 2026-04-07T01-55-44_824-jvmRun1 surefire-20260407015544906_1tmp surefire_0-20260407015544906_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="/data/Antigravity/Qubetics API Automation/target/test-classes:/data/Antigravity/Qubetics API Automation/target/classes:/home/user/.m2/repository/io/rest-assured/rest-assured/5.3.2/rest-assured-5.3.2.jar:/home/user/.m2/repository/org/apache/groovy/groovy/4.0.11/groovy-4.0.11.jar:/home/user/.m2/repository/org/apache/groovy/groovy-xml/4.0.11/groovy-xml-4.0.11.jar:/home/user/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/home/user/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/home/user/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/home/user/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/home/user/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/home/user/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/home/user/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/home/user/.m2/repository/io/rest-assured/json-path/5.3.2/json-path-5.3.2.jar:/home/user/.m2/repository/org/apache/groovy/groovy-json/4.0.11/groovy-json-4.0.11.jar:/home/user/.m2/repository/io/rest-assured/rest-assured-common/5.3.2/rest-assured-common-5.3.2.jar:/home/user/.m2/repository/io/rest-assured/xml-path/5.3.2/xml-path-5.3.2.jar:/home/user/.m2/repository/org/apache/commons/commons-lang3/3.11/commons-lang3-3.11.jar:/home/user/.m2/repository/org/testng/testng/7.8.0/testng-7.8.0.jar:/home/user/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/home/user/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/home/user/.m2/repository/org/webjars/jquery/3.6.1/jquery-3.6.1.jar:/home/user/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.15.2/jackson-databind-2.15.2.jar:/home/user/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.15.2/jackson-annotations-2.15.2.jar:/home/user/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.15.2/jackson-core-2.15.2.jar:/home/user/.m2/repository/org/apache/logging/log4j/log4j-core/2.20.0/log4j-core-2.20.0.jar:/home/user/.m2/repository/org/apache/logging/log4j/log4j-api/2.20.0/log4j-api-2.20.0.jar:/home/user/.m2/repository/io/qameta/allure/allure-rest-assured/2.24.0/allure-rest-assured-2.24.0.jar:/home/user/.m2/repository/io/qameta/allure/allure-attachments/2.24.0/allure-attachments-2.24.0.jar:/home/user/.m2/repository/org/freemarker/freemarker/2.3.31/freemarker-2.3.31.jar:/home/user/.m2/repository/io/qameta/allure/allure-testng/2.24.0/allure-testng-2.24.0.jar:/home/user/.m2/repository/io/qameta/allure/allure-java-commons/2.24.0/allure-java-commons-2.24.0.jar:/home/user/.m2/repository/io/qameta/allure/allure-model/2.24.0/allure-model-2.24.0.jar:/home/user/.m2/repository/io/qameta/allure/allure-test-filter/2.24.0/allure-test-filter-2.24.0.jar:"/>
     <property name="sun.cpu.endian" value="little"/>
     <property name="user.home" value="/home/user"/>
     <property name="user.language" value="en"/>
     <property name="java.specification.vendor" value="Oracle Corporation"/>
-    <property name="java.version.date" value="2025-10-21"/>
-    <property name="java.home" value="/usr/lib/jvm/java-25-openjdk-amd64"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="/usr/lib/jvm/java-17-openjdk-amd64"/>
     <property name="file.separator" value="/"/>
     <property name="basedir" value="/data/Antigravity/Qubetics API Automation"/>
     <property name="java.vm.compressedOopsMode" value="Zero based"/>
     <property name="line.separator" value="&#10;"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
-    <property name="surefire.real.class.path" value="/data/Antigravity/Qubetics API Automation/target/surefire/surefirebooter-20260204100552134_3.jar"/>
+    <property name="surefire.real.class.path" value="/data/Antigravity/Qubetics API Automation/target/surefire/surefirebooter-20260407015544906_3.jar"/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
-    <property name="java.runtime.version" value="25.0.1+8-Ubuntu-122.04"/>
+    <property name="java.runtime.version" value="17.0.18+8-Ubuntu-124.04.1"/>
     <property name="user.name" value="user"/>
-    <property name="stdout.encoding" value="UTF-8"/>
     <property name="path.separator" value=":"/>
     <property name="os.version" value="6.8.0-90-generic"/>
     <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
     <property name="file.encoding" value="UTF-8"/>
     <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
     <property name="localRepository" value="/home/user/.m2/repository"/>
-    <property name="java.vendor.url.bug" value="https://bugs.launchpad.net/ubuntu/+source/openjdk-25"/>
+    <property name="java.vendor.url.bug" value="https://bugs.launchpad.net/ubuntu/+source/openjdk-17"/>
     <property name="java.io.tmpdir" value="/tmp"/>
-    <property name="java.version" value="25.0.1"/>
+    <property name="java.version" value="17.0.18"/>
     <property name="user.dir" value="/data/Antigravity/Qubetics API Automation"/>
     <property name="os.arch" value="amd64"/>
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
     <property name="native.encoding" value="UTF-8"/>
     <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/>
     <property name="java.vm.info" value="mixed mode, sharing"/>
-    <property name="stderr.encoding" value="UTF-8"/>
     <property name="java.vendor" value="Ubuntu"/>
-    <property name="java.vm.version" value="25.0.1+8-Ubuntu-122.04"/>
-    <property name="stdin.encoding" value="UTF-8"/>
+    <property name="java.vm.version" value="17.0.18+8-Ubuntu-124.04.1"/>
+    <property name="java.specification.maintenance.version" value="1"/>
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
-    <property name="java.class.version" value="69.0"/>
+    <property name="java.class.version" value="61.0"/>
   </properties>
-  <testcase name="testCurrentTokenPrice" classname="com.qubetics.tests.ExplorerApiTest" time="1.667">
+  <testcase name="testGetAllTokens" classname="com.qubetics.tests.TokensApiTest" time="2.294">
     <system-out><![CDATA[...
 ... TestNG 7.8.0 by Cédric Beust (cedric@beust.com)
 ...
 
 Request method:	GET
-Request URI:	https://evm-backend.qubetics.work/qubetics/explorer/current-token-price
+Request URI:	https://evm-backend.qubetics.work/qubetics/tokens/all-tokens?limit=10&page=1
 Proxy:			<none>
 Request params:	<none>
-Query params:	<none>
+Query params:	limit=10
+				page=1
 Form params:	<none>
 Path params:	<none>
 Headers:		Accept=*/*
@@ -72,11 +71,10 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:			<none>
 Request method:	GET
-Request URI:	https://evm-backend.qubetics.work/qubetics/tokens/all-tokens?limit=10&page=1
+Request URI:	https://evm-backend.qubetics.work/qubetics/explorer/current-token-price
 Proxy:			<none>
 Request params:	<none>
-Query params:	limit=10
-				page=1
+Query params:	<none>
 Form params:	<none>
 Path params:	<none>
 Headers:		Accept=*/*
@@ -111,9 +109,9 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:			<none>
 HTTP/1.1 200 OK
-Date: Wed, 04 Feb 2026 04:35:56 GMT
+Date: Mon, 06 Apr 2026 20:25:49 GMT
 Content-Type: application/json; charset=utf-8
-Transfer-Encoding: chunked
+Content-Length: 28
 Connection: keep-alive
 Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
 Access-Control-Allow-Origin: *
@@ -130,36 +128,15 @@ X-Permitted-Cross-Domain-Policies: none
 X-XSS-Protection: 0
 ETag: W/"1c-lrrqHFs2GuBi+mBUQJYpqzNh9OI"
 cf-cache-status: DYNAMIC
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=nlUbxVYL5Zo6lKU0dukpBx7h7H6t4WtCobYkYiJcRJU4PZEZCFvkv%2FU4r8KR5nfJIJKKFGDB41WLOK5HxuTcDSvQzh1srAPdJZ3BrhB608xfEYfazYcCOQ%3D%3D"}]}
-Content-Encoding: gzip
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Mo3soesYmJGePm%2B0Tvt29FCPa98B%2FJ3IwEOY%2FpfXX%2BGHM5nZoMRAQ2WzVXlZ3wAP4N5QzX6gTJwEN8eHHtXwUlfl%2FUKB%2B41TVjfsuTv2KT4PzTvXe7rzt3%2F8YyrrnAH1dc6uxMQ0HpvVSC4%3D"}]}
 Server: cloudflare
-CF-RAY: 9c8776d5f9cd3acb-BOM
+CF-RAY: 9e838622fb86a76f-DEL
 
 {
     "data": 0.03312422070606476
 }
-]]></system-out>
-    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
-SLF4J: Defaulting to no-operation (NOP) logger implementation
-SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
-]]></system-err>
-  </testcase>
-  <testcase name="testDashboard" classname="com.qubetics.tests.ExplorerApiTest" time="0.011">
-    <system-out><![CDATA[Request method:	GET
-Request URI:	https://evm-backend.qubetics.work/qubetics/transactions/get-all-transactions?limit=6&page=1&order=desc
-Proxy:			<none>
-Request params:	<none>
-Query params:	limit=6
-				page=1
-				order=desc
-Form params:	<none>
-Path params:	<none>
-Headers:		Accept=*/*
-Cookies:		<none>
-Multiparts:		<none>
-Body:			<none>
 HTTP/1.1 200 OK
-Date: Wed, 04 Feb 2026 04:35:57 GMT
+Date: Mon, 06 Apr 2026 20:25:49 GMT
 Content-Type: application/json; charset=utf-8
 Transfer-Encoding: chunked
 Connection: keep-alive
@@ -176,48 +153,588 @@ X-Download-Options: noopen
 X-Frame-Options: SAMEORIGIN
 X-Permitted-Cross-Domain-Policies: none
 X-XSS-Protection: 0
-ETag: W/"191-+yTcfBbGOHwwcJpyvhC71CfChSc"
+ETag: W/"15ca-DyAI7Dbtp/DFYinud1pf2AySrvU"
 cf-cache-status: DYNAMIC
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=IKnvRfEythVkDw4jvLgt8l2hXAXrgdk8WKDQ5UhhoprwHWJf%2FCNdcTyK%2BSGFKukwkJKQu4%2FrL4mgVYaXT%2FgiFzR%2F4L33KjCT%2FK3lFt4WOXoPzG1uFpI%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=XSQiAkYZ1iF%2FNWLX5dEpuGp00n6NIGtBqCMtQ6nKu9TXqc8QDcjolp0w55Y1r9pduXhRADxdG1IYtcNHnDEf2Tik5DPS8Gv%2F69NDqOHylekfIAT72rRPFCfjwvFynVyfcLqlXn5ggB60nOY%3D"}]}
 Content-Encoding: gzip
 Server: cloudflare
-CF-RAY: 9c8776d83c0ea7e8-DEL
+CF-RAY: 9e838622feada7bb-DEL
+
+{
+    "error": false,
+    "message": "transaction fetched successfully",
+    "data": {
+        "count": 59507,
+        "transactions": [
+            {
+                "id": 74954,
+                "blockhash": "0xb13d8d253329d12b2a9c57b76aa1ea2285bf67b80f956468a1b177726df098ce",
+                "blocknumber": 5281448,
+                "txhash": "0xca98b8ef9fbc7b881b2cc99e5adc24308e474a8565de63735fa5a51e271c116f",
+                "contractAddress": "N/A",
+                "status": "SUCCESS",
+                "type": "CONTRACT_TRANSFER",
+                "timestamp": "2026-04-06T20:21:42.000Z",
+                "fromAddress": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "toAddress": "0x33979fdEf0C1F501fF86Fa0E3670Ff26ecf0a43b",
+                "gasPrice": 7,
+                "gas": 178841,
+                "txFee": "0.000000000001470287",
+                "value": "1",
+                "token": "0",
+                "createdAt": "2026-04-06T20:21:49.425Z"
+            },
+            {
+                "id": 74953,
+                "blockhash": "0x803068241f4db413acba26fc7d2c362469a037f94ff4f620f1799047bcf18076",
+                "blocknumber": 5281155,
+                "txhash": "0x434f9c5010e4738ca4587361543d2c25caa2759491d3640629cfb9ebb37fd0e7",
+                "contractAddress": "N/A",
+                "status": "SUCCESS",
+                "type": "CONTRACT_TRANSFER",
+                "timestamp": "2026-04-06T19:50:50.000Z",
+                "fromAddress": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "toAddress": "0x33979fdEf0C1F501fF86Fa0E3670Ff26ecf0a43b",
+                "gasPrice": 7,
+                "gas": 2007666,
+                "txFee": "0.000000000014494725",
+                "value": "5",
+                "token": "0",
+                "createdAt": "2026-04-06T19:50:57.204Z"
+            },
+            {
+                "id": 74952,
+                "blockhash": "0x4e5e788a810107fe3d91c0dbc027027d233a3bef13947c74d4f29109eb2b943b",
+                "blocknumber": 5281140,
+                "txhash": "0x9f6c73f7b356081efe8ef2b54c1b8c0dce8a0b0990bcdd9d10b80d74ea36c754",
+                "contractAddress": "N/A",
+                "status": "SUCCESS",
+                "type": "CONTRACT_TRANSFER",
+                "timestamp": "2026-04-06T19:49:15.000Z",
+                "fromAddress": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "toAddress": "0x25Ee979c5D311CCe65aFB8a85071eB95CEcCe6D0",
+                "gasPrice": 7,
+                "gas": 46019,
+                "txFee": "0.000000000000322133",
+                "value": "0",
+                "token": "0",
+                "createdAt": "2026-04-06T19:49:21.998Z"
+            },
+            {
+                "id": 74951,
+                "blockhash": "0xe38f23f8c37208df0b8f5b1e7dd35f4963dd184f6628172bf18cc3c9131bf861",
+                "blocknumber": 5280867,
+                "txhash": "0x5af44f8b1176ec12b5e5e5af8d98cefc2ebe8614b2b52fa2d6005f5d63dcce5b",
+                "contractAddress": "0x33979fdEf0C1F501fF86Fa0E3670Ff26ecf0a43b",
+                "status": "SUCCESS",
+                "type": "CONTRACT_CREATION",
+                "timestamp": "2026-04-06T19:20:29.000Z",
+                "fromAddress": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "toAddress": "N/A",
+                "gasPrice": 8,
+                "gas": 254631,
+                "txFee": "0.000000000002037048",
+                "value": "0",
+                "token": "0",
+                "createdAt": "2026-04-06T19:20:36.209Z"
+            },
+            {
+                "id": 74949,
+                "blockhash": "0x013e580a35fa13b80b7b15b8071b32128213940bb303858a1f10da7e3101f324",
+                "blocknumber": 5280826,
+                "txhash": "0xe3f7b730978047f5bcab5a0a9dbc0675d97628fb1b8988b2a4b803d500261c21",
+                "contractAddress": "N/A",
+                "status": "SUCCESS",
+                "type": "CONTRACT_TRANSFER",
+                "timestamp": "2026-04-06T19:16:10.000Z",
+                "fromAddress": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "toAddress": "0x43EbA4E411760f0E1Bc0b57A083140451eD3fCe9",
+                "gasPrice": 8,
+                "gas": 52657,
+                "txFee": "0.000000000000424272",
+                "value": "0",
+                "token": "0",
+                "createdAt": "2026-04-06T19:16:16.987Z"
+            },
+            {
+                "id": 74950,
+                "blockhash": "0x013e580a35fa13b80b7b15b8071b32128213940bb303858a1f10da7e3101f324",
+                "blocknumber": 5280826,
+                "txhash": "0x75e563082341416f6d9a8366dc8d0c4bf0196be8206e9fb7d3836fe224af2143",
+                "contractAddress": "N/A",
+                "status": "SUCCESS",
+                "type": "CONTRACT_TRANSFER",
+                "timestamp": "2026-04-06T19:16:10.000Z",
+                "fromAddress": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "toAddress": "0x43EbA4E411760f0E1Bc0b57A083140451eD3fCe9",
+                "gasPrice": 8,
+                "gas": 52657,
+                "txFee": "0.000000000000424272",
+                "value": "0",
+                "token": "0",
+                "createdAt": "2026-04-06T19:16:16.995Z"
+            },
+            {
+                "id": 74948,
+                "blockhash": "0xe77abcd77624b9650d9f1992b2e7889fd5cc490467f4c7c54c2db4ca9a05df15",
+                "blocknumber": 5280825,
+                "txhash": "0xd454c1cafc5667ee7122cc65998cda31ef281dcf5fc45eb95f7cfd4b035f6f78",
+                "contractAddress": "0x43EbA4E411760f0E1Bc0b57A083140451eD3fCe9",
+                "status": "SUCCESS",
+                "type": "CONTRACT_CREATION",
+                "timestamp": "2026-04-06T19:16:04.000Z",
+                "fromAddress": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "toAddress": "N/A",
+                "gasPrice": 8,
+                "gas": 209415,
+                "txFee": "0.00000000000167532",
+                "value": "0",
+                "token": "0",
+                "createdAt": "2026-04-06T19:16:10.845Z"
+            },
+            {
+                "id": 74947,
+                "blockhash": "0x22772732d00852b823beb1fa38595233266197e0ffeb9922deeff1387feadf8f",
+                "blocknumber": 5280777,
+                "txhash": "0x9d9381131b19c55652ee2d24392729b332700ff6f6d27307789ab6ecd822ff25",
+                "contractAddress": "0x53B02AC2A2fD500743D2A6892fbc93eee69d7392",
+                "status": "SUCCESS",
+                "type": "CONTRACT_CREATION",
+                "timestamp": "2026-04-06T19:11:00.000Z",
+                "fromAddress": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "toAddress": "N/A",
+                "gasPrice": 8,
+                "gas": 1917683,
+                "txFee": "0.000000000015341464",
+                "value": "0",
+                "token": "0",
+                "createdAt": "2026-04-06T19:11:06.909Z"
+            },
+            {
+                "id": 74946,
+                "blockhash": "0x433f775fc8f96f35234a4ba93f9c75d1492d4eee573737b330e7fbb82ddee3ce",
+                "blocknumber": 5280688,
+                "txhash": "0x38224b367a0f3bf118b6aea08ba294a9e7c97a3cdb1fcc11ee53b308ecc870a5",
+                "contractAddress": "N/A",
+                "status": "SUCCESS",
+                "type": "CONTRACT_TRANSFER",
+                "timestamp": "2026-04-06T19:01:37.000Z",
+                "fromAddress": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "toAddress": "0x25Ee979c5D311CCe65aFB8a85071eB95CEcCe6D0",
+                "gasPrice": 8,
+                "gas": 68194,
+                "txFee": "0.000000000000545552",
+                "value": "0",
+                "token": "0",
+                "createdAt": "2026-04-06T19:01:43.915Z"
+            },
+            {
+                "id": 74945,
+                "blockhash": "0x336c489dcb552ed4f2278aba79d3ab1419d05206270ed453cc557a49fc5190dc",
+                "blocknumber": 5280687,
+                "txhash": "0x75416f2999529e5bdb316a64fea272c05c8c6acf8990299e28bed11268d50d6e",
+                "contractAddress": "0x25Ee979c5D311CCe65aFB8a85071eB95CEcCe6D0",
+                "status": "SUCCESS",
+                "type": "CONTRACT_CREATION",
+                "timestamp": "2026-04-06T19:01:31.000Z",
+                "fromAddress": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "toAddress": "N/A",
+                "gasPrice": 8,
+                "gas": 664150,
+                "txFee": "0.0000000000053132",
+                "value": "0",
+                "token": "0",
+                "createdAt": "2026-04-06T19:01:37.499Z"
+            }
+        ],
+        "nextCursor": 74945,
+        "prevCursor": null,
+        "previous30DaysTrxn": 206,
+        "activeAccount": 1,
+        "lastPage": 8
+    }
+}
+HTTP/1.1 200 OK
+Date: Mon, 06 Apr 2026 20:25:49 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Access-Control-Allow-Origin: *
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+Origin-Agent-Cluster: ?1
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Content-Type-Options: nosniff
+X-DNS-Prefetch-Control: off
+X-Download-Options: noopen
+X-Frame-Options: SAMEORIGIN
+X-Permitted-Cross-Domain-Policies: none
+X-XSS-Protection: 0
+ETag: W/"1271-EQtfTlgMI4m9/ShlQMbJJ+SZcfM"
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=m9cVXGLHsOeB2j8qdKj5qLxaz6GazFI3rsHZi3hBQ8HHBDk0Nu%2BgNkDuqcCNMJ4j7%2BSe%2BnnF0CyJyKh5MO9Y7uELaDyubVM9cXjbM0Kz09fU7FMvupQHepEuqrDBhwlvbSJCks7yDBuUIUc%3D"}]}
+Content-Encoding: gzip
+Server: cloudflare
+CF-RAY: 9e838622e9a0a815-DEL
 
 {
     "error": false,
     "message": "Success",
     "data": {
-        "apr": 30,
-        "validators": 4,
-        "circulationSupply": 609745914.7200007,
-        "latest_block": 4441144,
-        "total_transactions": 52163,
-        "total_accounts": 13159,
-        "bondedTokens": 46070813859.41549,
-        "bondedRate": 42.9363864167955,
-        "totalValidator": 23,
-        "apy": 30,
-        "marketCap": 20197358.253806643,
-        "community_pool": "142608760338379708217855537.611033021046509385",
-        "burnedAmount": 52806.16369347869
+        "count": 102,
+        "erc20Count": 102,
+        "tokens": [
+            {
+                "id": 134,
+                "creator": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "decimal": "18",
+                "totalSupply": "1000000000000000000000",
+                "type": "ERC-20",
+                "tokenName": "Qubetics USD",
+                "tokenSymbol": "QUSD",
+                "contractAddress": "0x25Ee979c5D311CCe65aFB8a85071eB95CEcCe6D0",
+                "blockHash": "0x336c489dcb552ed4f2278aba79d3ab1419d05206270ed453cc557a49fc5190dc",
+                "blockNumber": 5280687,
+                "createdAt": "2026-04-06T19:01:37.593Z",
+                "updatedAt": "2026-04-06T19:49:22.116Z",
+                "holders": 1,
+                "iconUrl": "",
+                "contractname": ""
+            },
+            {
+                "id": 133,
+                "creator": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "decimal": "18",
+                "totalSupply": "0",
+                "type": "ERC-20",
+                "tokenName": "Wrapped TICS",
+                "tokenSymbol": "WTICS",
+                "contractAddress": "0xF9F65AED67d13C3e5BF747eAD7ddeb4378DF0b84",
+                "blockHash": "0x88dde60d2fe1ffbda417d22cba5cc4ffe32353bca5ce90bd94e89fce8afd6b02",
+                "blockNumber": 5274058,
+                "createdAt": "2026-04-06T07:21:26.070Z",
+                "updatedAt": "2026-04-06T07:21:26.070Z",
+                "holders": 1,
+                "iconUrl": "",
+                "contractname": ""
+            },
+            {
+                "id": 132,
+                "creator": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "decimal": "18",
+                "totalSupply": "0",
+                "type": "ERC-20",
+                "tokenName": "Wrapped TICS",
+                "tokenSymbol": "WTICS",
+                "contractAddress": "0xebf94Be56fDA37123b94f7E2cd0e387646415f8E",
+                "blockHash": "0x1e9a407bd54ec4dbe416f1be1f670a8ca19244283427566be80de22668348911",
+                "blockNumber": 5274030,
+                "createdAt": "2026-04-06T07:18:28.520Z",
+                "updatedAt": "2026-04-06T07:18:28.520Z",
+                "holders": 1,
+                "iconUrl": "",
+                "contractname": ""
+            },
+            {
+                "id": 131,
+                "creator": "0x01Cd62957A9f4423F5a87aDee6719c71C0D72c51",
+                "decimal": "18",
+                "totalSupply": "1000000000000000000000000",
+                "type": "ERC-20",
+                "tokenName": "TicUSD",
+                "tokenSymbol": "TUSD",
+                "contractAddress": "0x5f0aBD5E07eE62Dd06418803d418a9A2B9b2e766",
+                "blockHash": "0x04d46528981c2ed05344efd4c0747a75894b4186683c7d71ecec378ec1e479a4",
+                "blockNumber": 4769559,
+                "createdAt": "2026-02-28T07:31:54.410Z",
+                "updatedAt": "2026-02-28T07:32:00.697Z",
+                "holders": 1,
+                "iconUrl": "",
+                "contractname": ""
+            },
+            {
+                "id": 130,
+                "creator": "0x01Cd62957A9f4423F5a87aDee6719c71C0D72c51",
+                "decimal": "18",
+                "totalSupply": "0",
+                "type": "ERC-20",
+                "tokenName": "Wrapped TICS",
+                "tokenSymbol": "WTICS",
+                "contractAddress": "0xE6752C6fB7735c7C752e6Cd19dDCB3Fff5694c8E",
+                "blockHash": "0x492f1e3c71ff7ba0d00188ae599eb749eb1021df9433a3d02dd779ebbdd35d96",
+                "blockNumber": 4769392,
+                "createdAt": "2026-02-28T07:14:17.763Z",
+                "updatedAt": "2026-02-28T07:14:17.763Z",
+                "holders": 1,
+                "iconUrl": "",
+                "contractname": ""
+            },
+            {
+                "id": 129,
+                "creator": "0x2999e7035D2b67ef48d1A1166e2a4830B6E61553",
+                "decimal": "6",
+                "totalSupply": "1000000000000",
+                "type": "ERC-20",
+                "tokenName": "Test USDC",
+                "tokenSymbol": "tUSDC",
+                "contractAddress": "0x0Cbd07D84DF986581FC02d36aC4D3d32b31a3748",
+                "blockHash": "0xddeb7f66e814795f94ac893b343d7ed30d441419aaeee7815928289ddf704d01",
+                "blockNumber": 4745856,
+                "createdAt": "2026-02-26T13:44:09.954Z",
+                "updatedAt": "2026-02-26T13:44:22.444Z",
+                "holders": 1,
+                "iconUrl": "",
+                "contractname": ""
+            },
+            {
+                "id": 128,
+                "creator": "0x2999e7035D2b67ef48d1A1166e2a4830B6E61553",
+                "decimal": "6",
+                "totalSupply": "1000000000000",
+                "type": "ERC-20",
+                "tokenName": "Test USDC",
+                "tokenSymbol": "tUSDC",
+                "contractAddress": "0x3f849eBCc1d26E4F275cD3fd634BFFC8EC9E21Fe",
+                "blockHash": "0xf9f1861c87eba5254adf2cbcf0b31690f2c2edaf031c81ce8dce5ae3012d63ff",
+                "blockNumber": 4722612,
+                "createdAt": "2026-02-24T20:43:36.766Z",
+                "updatedAt": "2026-03-03T09:57:41.714Z",
+                "holders": 1,
+                "iconUrl": "",
+                "contractname": ""
+            },
+            {
+                "id": 127,
+                "creator": "0x2999e7035D2b67ef48d1A1166e2a4830B6E61553",
+                "decimal": "6",
+                "totalSupply": "1000000000000",
+                "type": "ERC-20",
+                "tokenName": "Test USDC",
+                "tokenSymbol": "tUSDC",
+                "contractAddress": "0x4b6BFFb9B55279205379a8a034A2A26C6663E8DE",
+                "blockHash": "0x2be5253bb8d2bb8463d28e85fc23997ef8ef4fa14fdadf069b747ea339312e47",
+                "blockNumber": 4695690,
+                "createdAt": "2026-02-22T21:15:21.557Z",
+                "updatedAt": "2026-02-24T11:21:13.351Z",
+                "holders": 1,
+                "iconUrl": "",
+                "contractname": ""
+            },
+            {
+                "id": 126,
+                "creator": "0x2999e7035D2b67ef48d1A1166e2a4830B6E61553",
+                "decimal": "6",
+                "totalSupply": "1010000000000",
+                "type": "ERC-20",
+                "tokenName": "Test USDC",
+                "tokenSymbol": "tUSDC",
+                "contractAddress": "0x4EE8202344f85924fA5f7a8349f0B24e44CeD6fd",
+                "blockHash": "0x6564116c0a6aadb30181ab5e5c82d53be6f4d2635e4b1bb8323d3cb6b83ae617",
+                "blockNumber": 4694549,
+                "createdAt": "2026-02-22T19:13:59.329Z",
+                "updatedAt": "2026-02-25T09:59:44.312Z",
+                "holders": 1,
+                "iconUrl": "",
+                "contractname": ""
+            },
+            {
+                "id": 125,
+                "creator": "0x102C61C20eC6a13ee172ae975F8D7E0714Daf4Ee",
+                "decimal": "18",
+                "totalSupply": "123234345434543460",
+                "type": "ERC-20",
+                "tokenName": "MyToken",
+                "tokenSymbol": "MTK",
+                "contractAddress": "0x9824284C0BBA0bFF7EB9E434851C17E1f1264627",
+                "blockHash": "0xb7c58d682abc0add3fbeb5abd5cea824245f762a70d2f1f388573d8d3f57bde1",
+                "blockNumber": 4428919,
+                "createdAt": "2026-02-03T07:00:47.368Z",
+                "updatedAt": "2026-02-03T07:02:16.618Z",
+                "holders": 1,
+                "iconUrl": "",
+                "contractname": ""
+            }
+        ],
+        "nextCursor": 125,
+        "prevCursor": null,
+        "lastPage": 4
     }
 }
 ]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+]]></system-err>
   </testcase>
-  <testcase name="testGraphAccount" classname="com.qubetics.tests.ExplorerApiTest" time="0.145">
+  <testcase name="testGetAllTransactionsLimit10" classname="com.qubetics.tests.TransactionsApiTest" time="2.295"/>
+  <testcase name="testGetAllTransactionsLimit6" classname="com.qubetics.tests.TransactionsApiTest" time="0.014">
     <system-out><![CDATA[Request method:	GET
-Request URI:	https://evm-backend.qubetics.work/qubetics/blocks/state-sync
+Request URI:	https://evm-backend.qubetics.work/qubetics/explorer/graph/account?interval=7&time=d
 Proxy:			<none>
 Request params:	<none>
-Query params:	<none>
+Query params:	interval=7
+				time=d
 Form params:	<none>
 Path params:	<none>
 Headers:		Accept=*/*
 Cookies:		<none>
 Multiparts:		<none>
 Body:			<none>
-Request method:	GET
-Request URI:	https://evm-backend.qubetics.work/qubetics/validators/getAllValidators?limit=10&page=1
+HTTP/1.1 200 OK
+Date: Mon, 06 Apr 2026 20:25:50 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Access-Control-Allow-Origin: *
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+Origin-Agent-Cluster: ?1
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Content-Type-Options: nosniff
+X-DNS-Prefetch-Control: off
+X-Download-Options: noopen
+X-Frame-Options: SAMEORIGIN
+X-Permitted-Cross-Domain-Policies: none
+X-XSS-Protection: 0
+ETag: W/"d61-33gaA98TIzWP+sJu23pb08lI2AQ"
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=5KEPAdeM62nQewuK0ex9KiWkHL4o8jUOpg%2BGYRRgwJg3Mk0gUJRpWBj0y4MzzBRTgE21jiQKsG7n%2BgNTjE%2FQTVZdn1pXTd5E3j3B6F4WiPsq%2FObCu89ZHEguchV%2FJqExBITGHW%2FCCNGDC1M%3D"}]}
+Content-Encoding: gzip
+Server: cloudflare
+CF-RAY: 9e8386267ea3a827-DEL
+
+{
+    "error": false,
+    "message": "transaction fetched successfully",
+    "data": {
+        "count": 59507,
+        "transactions": [
+            {
+                "id": 74954,
+                "blockhash": "0xb13d8d253329d12b2a9c57b76aa1ea2285bf67b80f956468a1b177726df098ce",
+                "blocknumber": 5281448,
+                "txhash": "0xca98b8ef9fbc7b881b2cc99e5adc24308e474a8565de63735fa5a51e271c116f",
+                "contractAddress": "N/A",
+                "status": "SUCCESS",
+                "type": "CONTRACT_TRANSFER",
+                "timestamp": "2026-04-06T20:21:42.000Z",
+                "fromAddress": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "toAddress": "0x33979fdEf0C1F501fF86Fa0E3670Ff26ecf0a43b",
+                "gasPrice": 7,
+                "gas": 178841,
+                "txFee": "0.000000000001470287",
+                "value": "1",
+                "token": "0",
+                "createdAt": "2026-04-06T20:21:49.425Z"
+            },
+            {
+                "id": 74953,
+                "blockhash": "0x803068241f4db413acba26fc7d2c362469a037f94ff4f620f1799047bcf18076",
+                "blocknumber": 5281155,
+                "txhash": "0x434f9c5010e4738ca4587361543d2c25caa2759491d3640629cfb9ebb37fd0e7",
+                "contractAddress": "N/A",
+                "status": "SUCCESS",
+                "type": "CONTRACT_TRANSFER",
+                "timestamp": "2026-04-06T19:50:50.000Z",
+                "fromAddress": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "toAddress": "0x33979fdEf0C1F501fF86Fa0E3670Ff26ecf0a43b",
+                "gasPrice": 7,
+                "gas": 2007666,
+                "txFee": "0.000000000014494725",
+                "value": "5",
+                "token": "0",
+                "createdAt": "2026-04-06T19:50:57.204Z"
+            },
+            {
+                "id": 74952,
+                "blockhash": "0x4e5e788a810107fe3d91c0dbc027027d233a3bef13947c74d4f29109eb2b943b",
+                "blocknumber": 5281140,
+                "txhash": "0x9f6c73f7b356081efe8ef2b54c1b8c0dce8a0b0990bcdd9d10b80d74ea36c754",
+                "contractAddress": "N/A",
+                "status": "SUCCESS",
+                "type": "CONTRACT_TRANSFER",
+                "timestamp": "2026-04-06T19:49:15.000Z",
+                "fromAddress": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "toAddress": "0x25Ee979c5D311CCe65aFB8a85071eB95CEcCe6D0",
+                "gasPrice": 7,
+                "gas": 46019,
+                "txFee": "0.000000000000322133",
+                "value": "0",
+                "token": "0",
+                "createdAt": "2026-04-06T19:49:21.998Z"
+            },
+            {
+                "id": 74951,
+                "blockhash": "0xe38f23f8c37208df0b8f5b1e7dd35f4963dd184f6628172bf18cc3c9131bf861",
+                "blocknumber": 5280867,
+                "txhash": "0x5af44f8b1176ec12b5e5e5af8d98cefc2ebe8614b2b52fa2d6005f5d63dcce5b",
+                "contractAddress": "0x33979fdEf0C1F501fF86Fa0E3670Ff26ecf0a43b",
+                "status": "SUCCESS",
+                "type": "CONTRACT_CREATION",
+                "timestamp": "2026-04-06T19:20:29.000Z",
+                "fromAddress": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "toAddress": "N/A",
+                "gasPrice": 8,
+                "gas": 254631,
+                "txFee": "0.000000000002037048",
+                "value": "0",
+                "token": "0",
+                "createdAt": "2026-04-06T19:20:36.209Z"
+            },
+            {
+                "id": 74950,
+                "blockhash": "0x013e580a35fa13b80b7b15b8071b32128213940bb303858a1f10da7e3101f324",
+                "blocknumber": 5280826,
+                "txhash": "0x75e563082341416f6d9a8366dc8d0c4bf0196be8206e9fb7d3836fe224af2143",
+                "contractAddress": "N/A",
+                "status": "SUCCESS",
+                "type": "CONTRACT_TRANSFER",
+                "timestamp": "2026-04-06T19:16:10.000Z",
+                "fromAddress": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "toAddress": "0x43EbA4E411760f0E1Bc0b57A083140451eD3fCe9",
+                "gasPrice": 8,
+                "gas": 52657,
+                "txFee": "0.000000000000424272",
+                "value": "0",
+                "token": "0",
+                "createdAt": "2026-04-06T19:16:16.995Z"
+            },
+            {
+                "id": 74949,
+                "blockhash": "0x013e580a35fa13b80b7b15b8071b32128213940bb303858a1f10da7e3101f324",
+                "blocknumber": 5280826,
+                "txhash": "0xe3f7b730978047f5bcab5a0a9dbc0675d97628fb1b8988b2a4b803d500261c21",
+                "contractAddress": "N/A",
+                "status": "SUCCESS",
+                "type": "CONTRACT_TRANSFER",
+                "timestamp": "2026-04-06T19:16:10.000Z",
+                "fromAddress": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "toAddress": "0x43EbA4E411760f0E1Bc0b57A083140451eD3fCe9",
+                "gasPrice": 8,
+                "gas": 52657,
+                "txFee": "0.000000000000424272",
+                "value": "0",
+                "token": "0",
+                "createdAt": "2026-04-06T19:16:16.987Z"
+            }
+        ],
+        "nextCursor": 74949,
+        "prevCursor": null,
+        "previous30DaysTrxn": 206,
+        "activeAccount": 1,
+        "lastPage": 6
+    }
+}
+]]></system-out>
+  </testcase>
+  <testcase name="testCurrentTokenPrice" classname="com.qubetics.tests.ExplorerApiTest" time="2.295"/>
+  <testcase name="testDashboard" classname="com.qubetics.tests.ExplorerApiTest" time="0.021">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	https://evm-backend.qubetics.work/qubetics/contracts/all-contracts?limit=10&page=1
 Proxy:			<none>
 Request params:	<none>
 Query params:	limit=10
@@ -229,7 +746,7 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:			<none>
 HTTP/1.1 200 OK
-Date: Wed, 04 Feb 2026 04:35:57 GMT
+Date: Mon, 06 Apr 2026 20:25:50 GMT
 Content-Type: application/json; charset=utf-8
 Transfer-Encoding: chunked
 Connection: keep-alive
@@ -246,12 +763,59 @@ X-Download-Options: noopen
 X-Frame-Options: SAMEORIGIN
 X-Permitted-Cross-Domain-Policies: none
 X-XSS-Protection: 0
-ETag: W/"1d4-4RyACYydGgTD49jU43QIj5bnDjI"
+ETag: W/"192-GXMfAT6KVav+ROq604nT1/z+5jM"
 cf-cache-status: DYNAMIC
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=1HaYR5vr44Ij%2FtvI4ancseBx5LG1Nj18k5qbSaBcsFMizWGKrcTmx%2BW%2Bsw916DW5ML1MQ1lcnGH7ETRK3La4ogYlTih8A%2BUR9F6JYBRBkwr%2B3393WlI%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=3x2lw9kRJW%2F9%2FlhZ87eLRgw5hylBuUWRqg0dfuyrmyb9ViKg6AFeN9CKavn2P9KxZ9jAuh4kw4Gv9y3UXS0qbLLQ6dNMQpTkFOv99nm4dM5tAIlY%2FYrk5pP%2BnA7Nz7W3B9OQBXcHad%2BTrAc%3D"}]}
 Content-Encoding: gzip
 Server: cloudflare
-CF-RAY: 9c8776dbfcffa80f-DEL
+CF-RAY: 9e8386266f5b5c15-DEL
+
+{
+    "error": false,
+    "message": "Success",
+    "data": {
+        "apr": 30,
+        "validators": 4,
+        "circulationSupply": 609745914.7200007,
+        "latest_block": 5281486,
+        "total_transactions": 59505,
+        "total_accounts": 16426,
+        "bondedTokens": 46070812322.43496,
+        "bondedRate": 42.39070103778657,
+        "totalValidator": 23,
+        "apy": 30,
+        "marketCap": 20197358.253806643,
+        "community_pool": "170675996012409881219384891.065812178249725469",
+        "burnedAmount": 52806.86281985589
+    }
+}
+]]></system-out>
+  </testcase>
+  <testcase name="testGraphAccount" classname="com.qubetics.tests.ExplorerApiTest" time="0.189">
+    <system-out><![CDATA[HTTP/1.1 200 OK
+Date: Mon, 06 Apr 2026 20:25:50 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Access-Control-Allow-Origin: *
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+Origin-Agent-Cluster: ?1
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Content-Type-Options: nosniff
+X-DNS-Prefetch-Control: off
+X-Download-Options: noopen
+X-Frame-Options: SAMEORIGIN
+X-Permitted-Cross-Domain-Policies: none
+X-XSS-Protection: 0
+ETag: W/"1ca-e4vzODxAvCY9sTfFDqlOMWoN3TI"
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=nPCyhh%2BEVttg2yhFY4XCs5lDA2tPF1BFfOlizrgfX1Ehv%2B44uzAI7XRhsm5k7Xyj%2FKh%2FI0fRDqSity3NrWxvpeOxkDMZ4eLeu8%2FrBdtJ1XJ2wiRIR9OzCxFSQVmjAtedGvDEyF0fE%2BYzS4g%3D"}]}
+Content-Encoding: gzip
+Server: cloudflare
+CF-RAY: 9e838628ea30a7b5-DEL
 
 {
     "error": false,
@@ -259,42 +823,42 @@ CF-RAY: 9c8776dbfcffa80f-DEL
     "data": {
         "finalData": [
             {
-                "createdAt": "2026-01-29T00:00:00.000Z",
-                "count": 48
+                "createdAt": "2026-03-31T00:00:00.000Z",
+                "count": 0
             },
             {
-                "createdAt": "2026-01-30T00:00:00.000Z",
-                "count": 15
+                "createdAt": "2026-04-01T00:00:00.000Z",
+                "count": 0
             },
             {
-                "createdAt": "2026-01-31T00:00:00.000Z",
-                "count": 6
+                "createdAt": "2026-04-02T00:00:00.000Z",
+                "count": 0
             },
             {
-                "createdAt": "2026-02-01T00:00:00.000Z",
-                "count": 296
+                "createdAt": "2026-04-03T00:00:00.000Z",
+                "count": 0
             },
             {
-                "createdAt": "2026-02-02T00:00:00.000Z",
-                "count": 535
+                "createdAt": "2026-04-04T00:00:00.000Z",
+                "count": 1
             },
             {
-                "createdAt": "2026-02-03T00:00:00.000Z",
-                "count": 2076
+                "createdAt": "2026-04-05T00:00:00.000Z",
+                "count": 0
             },
             {
-                "createdAt": "2026-02-04T00:00:00.000Z",
-                "count": 66
+                "createdAt": "2026-04-06T00:00:00.000Z",
+                "count": 8
             }
         ],
-        "count": 13160
+        "count": 16428
     }
 }
 ]]></system-out>
   </testcase>
-  <testcase name="testGraphCoinPrice" classname="com.qubetics.tests.ExplorerApiTest" time="0.27">
+  <testcase name="testGraphCoinPrice" classname="com.qubetics.tests.ExplorerApiTest" time="0.159">
     <system-out><![CDATA[HTTP/1.1 200 OK
-Date: Wed, 04 Feb 2026 04:35:57 GMT
+Date: Mon, 06 Apr 2026 20:25:50 GMT
 Content-Type: application/json; charset=utf-8
 Transfer-Encoding: chunked
 Connection: keep-alive
@@ -311,12 +875,12 @@ X-Download-Options: noopen
 X-Frame-Options: SAMEORIGIN
 X-Permitted-Cross-Domain-Policies: none
 X-XSS-Protection: 0
-ETag: W/"20a-euwF9I8Q6A8hCTdNEDyJrCyizfA"
+ETag: W/"20a-BgX8gI/bB/Zs4QdMTMGRP8OiBoY"
 cf-cache-status: DYNAMIC
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=jdCza2j8d1BLif8Q9nlYu8UCz6sRQmBVg4FXujlAOQB4RvUyI1J9c6mSLdJd%2FX9BvxZlOq5MB7JWzhFwULFvw3yVTe7UouZ84UjNOFLDc1hoQTubkLA7Ew%3D%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ZVKTWpQDgL8FlNymAFUKJCth4Pp%2BRO3206fYJr0BBrcYOKWjiicKLRcEsmuG2%2FwFehLTVUUN0nXKsct6o195AF8ehXV6SrRDrJMHmx%2FLA22b9xC5UcjqnuoS%2FMKwo4K%2FS6Xv3sHcKwk8EGE%3D"}]}
 Content-Encoding: gzip
 Server: cloudflare
-CF-RAY: 9c8776dd4e1b3e03-BOM
+CF-RAY: 9e83862a0a273ebe-DEL
 
 {
     "error": false,
@@ -352,14 +916,26 @@ CF-RAY: 9c8776dd4e1b3e03-BOM
                 "value": 0.03312422070606476
             }
         ],
-        "count": 50844
+        "count": 47737
     }
 }
 ]]></system-out>
   </testcase>
-  <testcase name="testGraphCoinTransfer" classname="com.qubetics.tests.ExplorerApiTest" time="0.148">
-    <system-out><![CDATA[HTTP/1.1 200 OK
-Date: Wed, 04 Feb 2026 04:35:57 GMT
+  <testcase name="testGraphCoinTransfer" classname="com.qubetics.tests.ExplorerApiTest" time="0.171">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	https://evm-backend.qubetics.work/qubetics/explorer/graph/coin-transfer?interval=7&time=d
+Proxy:			<none>
+Request params:	<none>
+Query params:	interval=7
+				time=d
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Mon, 06 Apr 2026 20:25:50 GMT
 Content-Type: application/json; charset=utf-8
 Transfer-Encoding: chunked
 Connection: keep-alive
@@ -376,12 +952,12 @@ X-Download-Options: noopen
 X-Frame-Options: SAMEORIGIN
 X-Permitted-Cross-Domain-Policies: none
 X-XSS-Protection: 0
-ETag: W/"1b9-nOVkuxdJ4AbxcHkSnokfn/mAnLE"
+ETag: W/"1ad-XqenPEQY2dMGP1ZgAtH1PWYGUBo"
 cf-cache-status: DYNAMIC
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=d4ukm7mhyvzJjnxc3nYRitScGMdNAwnZZppFVwk4nrMMOOHyBRWZsaVqfJdlrJSfKS1D4HegSFWeEINSnE9s8vVTuxxijHnnqsiSi7rFMaCb9yEIa2Y%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=7Rbv4WOgCNpcAdlG%2B3qa5BYFCkZvXFGUXW0eDsNb24rkTDW37HwfCQ1PoMKini69wwB%2BlD44QE7gZpxPq68oMZfYoI70Msh0UVMSH7ZQ21jNV5i7nT7y1ii1488KBtlUYmvYNpoNI7gApKg%3D"}]}
 Content-Encoding: gzip
 Server: cloudflare
-CF-RAY: 9c8776dead66a854-DEL
+CF-RAY: 9e83862affc7f92f-DEL
 
 {
     "error": false,
@@ -389,45 +965,45 @@ CF-RAY: 9c8776dead66a854-DEL
     "data": {
         "finalData": [
             {
-                "createdAt": "2026-01-29T00:00:00.000Z",
-                "count": 86
+                "createdAt": "2026-03-31T00:00:00.000Z",
+                "count": 0
             },
             {
-                "createdAt": "2026-01-30T00:00:00.000Z",
-                "count": 11
+                "createdAt": "2026-04-01T00:00:00.000Z",
+                "count": 0
             },
             {
-                "createdAt": "2026-01-31T00:00:00.000Z",
-                "count": 19
+                "createdAt": "2026-04-02T00:00:00.000Z",
+                "count": 0
             },
             {
-                "createdAt": "2026-02-01T00:00:00.000Z",
-                "count": 567
+                "createdAt": "2026-04-03T00:00:00.000Z",
+                "count": 0
             },
             {
-                "createdAt": "2026-02-02T00:00:00.000Z",
-                "count": 752
+                "createdAt": "2026-04-04T00:00:00.000Z",
+                "count": 1
             },
             {
-                "createdAt": "2026-02-03T00:00:00.000Z",
-                "count": 3893
+                "createdAt": "2026-04-05T00:00:00.000Z",
+                "count": 0
             },
             {
-                "createdAt": "2026-02-04T00:00:00.000Z",
-                "count": 361
+                "createdAt": "2026-04-06T00:00:00.000Z",
+                "count": 0
             }
         ],
-        "count": 50844
+        "count": 47737
     }
 }
 ]]></system-out>
   </testcase>
-  <testcase name="testGraphTPS" classname="com.qubetics.tests.ExplorerApiTest" time="0.15">
+  <testcase name="testGraphTPS" classname="com.qubetics.tests.ExplorerApiTest" time="0.163">
     <system-out><![CDATA[Request method:	GET
-Request URI:	https://evm-backend.qubetics.work/qubetics/explorer/graph/tps?interval=7&time=daily
+Request URI:	https://evm-backend.qubetics.work/qubetics/explorer/graph/tps?interval=30&time=daily
 Proxy:			<none>
 Request params:	<none>
-Query params:	interval=7
+Query params:	interval=30
 				time=daily
 Form params:	<none>
 Path params:	<none>
@@ -436,7 +1012,7 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:			<none>
 HTTP/1.1 200 OK
-Date: Wed, 04 Feb 2026 04:35:58 GMT
+Date: Mon, 06 Apr 2026 20:25:50 GMT
 Content-Type: application/json; charset=utf-8
 Transfer-Encoding: chunked
 Connection: keep-alive
@@ -453,12 +1029,12 @@ X-Download-Options: noopen
 X-Frame-Options: SAMEORIGIN
 X-Permitted-Cross-Domain-Policies: none
 X-XSS-Protection: 0
-ETag: W/"1b9-Iy0/oNG0Ba+eLSFTui1j572Jkwg"
+ETag: W/"644-izm3ucVB+qn5mu3mUTSppzBOAmw"
 cf-cache-status: DYNAMIC
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=jNIVMDLB%2F0U8rk5Fy8HnqbSMkUdbdjmB7ujxsjCBFc3pyRhEKCbEz0zcaAAamxbnP0MF4yckl5pimA1ACgxp7TwvjRaZcyIFdcvGaF4EeeDgymQRyh4%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=PAYiCUer8fiaiGXgNZNEMOihSUHxboWuD4yOW41VsUQIwuHGDVxrffKfoDIyO%2BoQ%2FTXdiDSpNBx4AWHRDgzBPP6W9US1ym7Ddbz78KtWMNX1cavhsmkQpjL6UQPfXfIjs0c83imAIHAfLlQ%3D"}]}
 Content-Encoding: gzip
 Server: cloudflare
-CF-RAY: 9c8776df9f123406-DEL
+CF-RAY: 9e83862c1b175c15-DEL
 
 {
     "error": false,
@@ -466,40 +1042,132 @@ CF-RAY: 9c8776df9f123406-DEL
     "data": {
         "finalData": [
             {
-                "createdAt": "2026-01-29T00:00:00.000Z",
-                "count": 116
+                "createdAt": "2026-03-08T00:00:00.000Z",
+                "count": 1
             },
             {
-                "createdAt": "2026-01-30T00:00:00.000Z",
-                "count": 87
+                "createdAt": "2026-03-09T00:00:00.000Z",
+                "count": 76
             },
             {
-                "createdAt": "2026-01-31T00:00:00.000Z",
-                "count": 30
+                "createdAt": "2026-03-10T00:00:00.000Z",
+                "count": 13
             },
             {
-                "createdAt": "2026-02-01T00:00:00.000Z",
-                "count": 570
+                "createdAt": "2026-03-11T00:00:00.000Z",
+                "count": 23
             },
             {
-                "createdAt": "2026-02-02T00:00:00.000Z",
-                "count": 789
+                "createdAt": "2026-03-12T00:00:00.000Z",
+                "count": 9
             },
             {
-                "createdAt": "2026-02-03T00:00:00.000Z",
-                "count": 3964
+                "createdAt": "2026-03-13T00:00:00.000Z",
+                "count": 1
             },
             {
-                "createdAt": "2026-02-04T00:00:00.000Z",
-                "count": 374
+                "createdAt": "2026-03-14T00:00:00.000Z",
+                "count": 2
+            },
+            {
+                "createdAt": "2026-03-15T00:00:00.000Z",
+                "count": 7
+            },
+            {
+                "createdAt": "2026-03-16T00:00:00.000Z",
+                "count": 0
+            },
+            {
+                "createdAt": "2026-03-17T00:00:00.000Z",
+                "count": 1
+            },
+            {
+                "createdAt": "2026-03-18T00:00:00.000Z",
+                "count": 1
+            },
+            {
+                "createdAt": "2026-03-19T00:00:00.000Z",
+                "count": 1
+            },
+            {
+                "createdAt": "2026-03-20T00:00:00.000Z",
+                "count": 1
+            },
+            {
+                "createdAt": "2026-03-21T00:00:00.000Z",
+                "count": 1
+            },
+            {
+                "createdAt": "2026-03-22T00:00:00.000Z",
+                "count": 1
+            },
+            {
+                "createdAt": "2026-03-23T00:00:00.000Z",
+                "count": 1
+            },
+            {
+                "createdAt": "2026-03-24T00:00:00.000Z",
+                "count": 0
+            },
+            {
+                "createdAt": "2026-03-25T00:00:00.000Z",
+                "count": 5
+            },
+            {
+                "createdAt": "2026-03-26T00:00:00.000Z",
+                "count": 8
+            },
+            {
+                "createdAt": "2026-03-27T00:00:00.000Z",
+                "count": 9
+            },
+            {
+                "createdAt": "2026-03-28T00:00:00.000Z",
+                "count": 0
+            },
+            {
+                "createdAt": "2026-03-29T00:00:00.000Z",
+                "count": 0
+            },
+            {
+                "createdAt": "2026-03-30T00:00:00.000Z",
+                "count": 1
+            },
+            {
+                "createdAt": "2026-03-31T00:00:00.000Z",
+                "count": 1
+            },
+            {
+                "createdAt": "2026-04-01T00:00:00.000Z",
+                "count": 0
+            },
+            {
+                "createdAt": "2026-04-02T00:00:00.000Z",
+                "count": 0
+            },
+            {
+                "createdAt": "2026-04-03T00:00:00.000Z",
+                "count": 0
+            },
+            {
+                "createdAt": "2026-04-04T00:00:00.000Z",
+                "count": 4
+            },
+            {
+                "createdAt": "2026-04-05T00:00:00.000Z",
+                "count": 3
+            },
+            {
+                "createdAt": "2026-04-06T00:00:00.000Z",
+                "count": 35
             }
         ],
-        "count": 5930
+        "count": 205
     }
 }
 ]]></system-out>
   </testcase>
-  <testcase name="testGraphTxFee" classname="com.qubetics.tests.ExplorerApiTest" time="0.143">
+  <testcase name="testGraphTxFee" classname="com.qubetics.tests.ExplorerApiTest" time="0.185">
     <system-out><![CDATA[Request method:	GET
 Request URI:	https://evm-backend.qubetics.work/qubetics/explorer/graph/tx-fee?interval=7&time=d
 Proxy:			<none>
@@ -513,7 +1181,7 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:			<none>
 HTTP/1.1 200 OK
-Date: Wed, 04 Feb 2026 04:35:58 GMT
+Date: Mon, 06 Apr 2026 20:25:51 GMT
 Content-Type: application/json; charset=utf-8
 Transfer-Encoding: chunked
 Connection: keep-alive
@@ -530,12 +1198,12 @@ X-Download-Options: noopen
 X-Frame-Options: SAMEORIGIN
 X-Permitted-Cross-Domain-Policies: none
 X-XSS-Protection: 0
-ETag: W/"247-zoLZBVrN7riqbjhowM/U+pFmVcg"
+ETag: W/"1fd-Jd+QtTlPm3LaB70vAWhQPYSX5wo"
 cf-cache-status: DYNAMIC
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=qEXDecPc%2BVhUwuHZ6AdpCoIanjoMxJ71mMiLmVukuUyy9ykwEfqjhw8Bz%2Fax4odlFw40UlRzYmQJQGOOfAhTy8kwNwqP4ypMnXJXI9F096s%2FKJyHxto%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=iQMD53xZmAnXCixkUQ5Hh0SWPIwGFCzT0aDZAdW4yLDBxXkcpbjwEsalbGYzhYsf1M4uy6lI7vuqj8H6co8n%2F0Loo6r3otAkqST8LcjrzGVDb7zbCSyurpoX2Iy%2FxFl1N3ycjsaBrIoGm8A%3D"}]}
 Content-Encoding: gzip
 Server: cloudflare
-CF-RAY: 9c8776e08b5ee61a-DEL
+CF-RAY: 9e83862d297ea788-DEL
 
 {
     "error": false,
@@ -543,32 +1211,32 @@ CF-RAY: 9c8776e08b5ee61a-DEL
     "data": {
         "finalData": [
             {
-                "createdAt": "2026-01-29T00:00:00.000Z",
-                "count": 0.01948425152213409
+                "createdAt": "2026-03-31T00:00:00.000Z",
+                "count": 9.44335e-13
             },
             {
-                "createdAt": "2026-01-30T00:00:00.000Z",
-                "count": 0.00039672159840720063
+                "createdAt": "2026-04-01T00:00:00.000Z",
+                "count": 0
             },
             {
-                "createdAt": "2026-01-31T00:00:00.000Z",
-                "count": 0.004955602507753389
+                "createdAt": "2026-04-02T00:00:00.000Z",
+                "count": 0
             },
             {
-                "createdAt": "2026-02-01T00:00:00.000Z",
-                "count": 0.07640858704380579
+                "createdAt": "2026-04-03T00:00:00.000Z",
+                "count": 0
             },
             {
-                "createdAt": "2026-02-02T00:00:00.000Z",
-                "count": 0.14120731324997335
+                "createdAt": "2026-04-04T00:00:00.000Z",
+                "count": 3.3946024e-11
             },
             {
-                "createdAt": "2026-02-03T00:00:00.000Z",
-                "count": 0.5899933144010389
+                "createdAt": "2026-04-05T00:00:00.000Z",
+                "count": 4.2002784e-11
             },
             {
-                "createdAt": "2026-02-04T00:00:00.000Z",
-                "count": 0.11425057903204554
+                "createdAt": "2026-04-06T00:00:00.000Z",
+                "count": 2.4742965800000004e-10
             }
         ],
         "count": 0
@@ -576,7 +1244,7 @@ CF-RAY: 9c8776e08b5ee61a-DEL
 }
 ]]></system-out>
   </testcase>
-  <testcase name="testGetAllTransactionsLimit10" classname="com.qubetics.tests.TransactionsApiTest" time="0.576">
+  <testcase name="testGetAllBlocks" classname="com.qubetics.tests.BlocksApiTest" time="0.086">
     <system-out><![CDATA[Request method:	GET
 Request URI:	https://evm-backend.qubetics.work/qubetics/explorer/dashboard
 Proxy:			<none>
@@ -588,230 +1256,21 @@ Headers:		Accept=*/*
 Cookies:		<none>
 Multiparts:		<none>
 Body:			<none>
-HTTP/1.1 200 OK
-Date: Wed, 04 Feb 2026 04:35:57 GMT
-Content-Type: application/json; charset=utf-8
-Transfer-Encoding: chunked
-Connection: keep-alive
-Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-Access-Control-Allow-Origin: *
-Cross-Origin-Opener-Policy: same-origin
-Cross-Origin-Resource-Policy: same-origin
-Origin-Agent-Cluster: ?1
-Referrer-Policy: no-referrer
-Strict-Transport-Security: max-age=15552000; includeSubDomains
-X-Content-Type-Options: nosniff
-X-DNS-Prefetch-Control: off
-X-Download-Options: noopen
-X-Frame-Options: SAMEORIGIN
-X-Permitted-Cross-Domain-Policies: none
-X-XSS-Protection: 0
-ETag: W/"15ed-xtOudVoGu6//ET+EdY7LVj7LvKQ"
-cf-cache-status: DYNAMIC
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=hrYWfRXDwh9CTYl7sx9Mj%2FFyHEUEwlD57NXXDTh6L92j2wQCNAsZmFRqspfcEwr1WAk9KQwuHcul5eQ64%2B9tFLxdRHF%2FK%2BQRlPWtr2GFVbZFt9asF%2FU%3D"}]}
-Content-Encoding: gzip
-Server: cloudflare
-CF-RAY: 9c8776d5eb37a7a4-DEL
-
-{
-    "error": false,
-    "message": "transaction fetched successfully",
-    "data": {
-        "count": 59937,
-        "transactions": [
-            {
-                "id": 67610,
-                "blockhash": "0xb38ce14af88269285be6eef4b156303bee7ebf1c5762d4e5a2514a720db1be45",
-                "blocknumber": 4440522,
-                "txhash": "0x3892d6704176dc6ce8534cc2711b4cf12395239bfbdc46a1245c74daec7bdd6a",
-                "contractAddress": "N/A",
-                "status": "SUCCESS",
-                "type": "COIN_TRANSFER",
-                "timestamp": "2026-02-04T03:30:10.000Z",
-                "fromAddress": "0xCDB3684EA93DD34F45E5Ea4c370000130eBCbDA9",
-                "toAddress": "0x66981C10A21d45fDB3189d2802F6F8ba8B9E26C8",
-                "gasPrice": 7,
-                "gas": 21000,
-                "txFee": "0.000000000000147",
-                "value": "100",
-                "token": "0",
-                "createdAt": "2026-02-04T03:30:16.974Z"
-            },
-            {
-                "id": 67609,
-                "blockhash": "0xf894e5557f50a05487228c87033f4245f7707eda038fd0ee6c4d3af8e805c599",
-                "blocknumber": 4440376,
-                "txhash": "0x9d6e4dc8b593ae5997c58f447f2cf614237140a0fc4f1f2a012f34366e92f922",
-                "contractAddress": "N/A",
-                "status": "SUCCESS",
-                "type": "COIN_TRANSFER",
-                "timestamp": "2026-02-04T03:14:46.000Z",
-                "fromAddress": "0xCDB3684EA93DD34F45E5Ea4c370000130eBCbDA9",
-                "toAddress": "0x66981C10A21d45fDB3189d2802F6F8ba8B9E26C8",
-                "gasPrice": 7,
-                "gas": 21000,
-                "txFee": "0.000000000000147",
-                "value": "20",
-                "token": "0",
-                "createdAt": "2026-02-04T03:14:53.276Z"
-            },
-            {
-                "id": 67608,
-                "blockhash": "0xed99da68812d0c9fe827a3ae1defe9ce3ece7d41fea0e02e87c6a42544b2e1c1",
-                "blocknumber": 4439447,
-                "txhash": "0x753ee09215535bdf4fff976de274d99d0bdca461d8da0df0d350c671c1c0bc25",
-                "contractAddress": "N/A",
-                "status": "SUCCESS",
-                "type": "COIN_TRANSFER",
-                "timestamp": "2026-02-04T01:36:02.000Z",
-                "fromAddress": "0xCDB3684EA93DD34F45E5Ea4c370000130eBCbDA9",
-                "toAddress": "0x212a57D5bF07bdfB9E7BaB462D64053D46fcF4dB",
-                "gasPrice": 7,
-                "gas": 21000,
-                "txFee": "0.000000000000147",
-                "value": "500",
-                "token": "0",
-                "createdAt": "2026-02-04T01:36:09.173Z"
-            },
-            {
-                "id": 67607,
-                "blockhash": "0x8f6d204d5a3d70b579f87f333df3908bca603d54b7e4359e18539670baac7907",
-                "blocknumber": 4439444,
-                "txhash": "0xe680b12b74a2cfc07812dafd7823baa34a48fd868a5fa1b2e1eeedf084cb6319",
-                "contractAddress": "N/A",
-                "status": "SUCCESS",
-                "type": "COIN_TRANSFER",
-                "timestamp": "2026-02-04T01:35:43.000Z",
-                "fromAddress": "0xCDB3684EA93DD34F45E5Ea4c370000130eBCbDA9",
-                "toAddress": "0x24FEa8e07D97606146175CEBc92b5f8005F49Bd4",
-                "gasPrice": 7,
-                "gas": 21000,
-                "txFee": "0.000000000000147",
-                "value": "500",
-                "token": "0",
-                "createdAt": "2026-02-04T01:35:50.132Z"
-            },
-            {
-                "id": 67606,
-                "blockhash": "0x6ec83e4a449c0d65a8766ef68fdbdfe81c6022f7bafa226683c4b36ef507ea90",
-                "blocknumber": 4439101,
-                "txhash": "0x6b9d0a385d4ab706542167d188af789b15199c2a63fa55e28f8bad8934e0f1c9",
-                "contractAddress": "N/A",
-                "status": "SUCCESS",
-                "type": "CONTRACT_TRANSFER",
-                "timestamp": "2026-02-04T00:59:24.000Z",
-                "fromAddress": "0x39F741db6bBae75cf56Bd4cfcc12935A5EF8d1C1",
-                "toAddress": "0x0055Ca34A66D962d68A07a3e1BA6d75b9e4cD383",
-                "gasPrice": 1000000000,
-                "gas": 2970757,
-                "txFee": "0.003318418",
-                "value": "0",
-                "token": "0",
-                "createdAt": "2026-02-04T00:59:31.454Z"
-            },
-            {
-                "id": 67605,
-                "blockhash": "0x1af65b3a9fcb0d8969349a3127ff56043394f3434036b683189cb3409e97d602",
-                "blocknumber": 4439075,
-                "txhash": "0x1a4066134eae9e948cee7b2ea49daed77b7ee9e2d9bd3874d3e5749db8448014",
-                "contractAddress": "N/A",
-                "status": "SUCCESS",
-                "type": "COIN_TRANSFER",
-                "timestamp": "2026-02-04T00:56:40.000Z",
-                "fromAddress": "0x88863DD1b6981d5100b76d70992b2A47302492Ff",
-                "toAddress": "0x433779CcB237405C5Cf7955c5664Ca92763fdBA2",
-                "gasPrice": 1000000000,
-                "gas": 150000,
-                "txFee": "0.0003",
-                "value": "0.000000000000000888",
-                "token": "0",
-                "createdAt": "2026-02-04T00:56:47.259Z"
-            },
-            {
-                "id": 67604,
-                "blockhash": "0x728f6db4a7457d7949fc46cc13eaa7f0d7eb8aafd9ebff7fce0c8663aa78bed4",
-                "blocknumber": 4439074,
-                "txhash": "0xd907fa9d77c3a686e157ca0bdd33b6daa0a016b8072fdfb8e58ad84b75e85ef0",
-                "contractAddress": "N/A",
-                "status": "SUCCESS",
-                "type": "COIN_TRANSFER",
-                "timestamp": "2026-02-04T00:56:34.000Z",
-                "fromAddress": "0x314eB7e76f756541cf1011473aBf51A9d8f6ceab",
-                "toAddress": "0x433779CcB237405C5Cf7955c5664Ca92763fdBA2",
-                "gasPrice": 1000000000,
-                "gas": 150000,
-                "txFee": "0.0003",
-                "value": "0.000000000000000888",
-                "token": "0",
-                "createdAt": "2026-02-04T00:56:40.881Z"
-            },
-            {
-                "id": 67603,
-                "blockhash": "0xf488e93dbc8ccd5e769b6d8f0440e564de92aa61b9b05c4869b172eff74d6c06",
-                "blocknumber": 4439073,
-                "txhash": "0x2c06625def6188ce19b0ec787c1ea2fbd92d99c10d314449dc3bad65e63578c2",
-                "contractAddress": "N/A",
-                "status": "SUCCESS",
-                "type": "COIN_TRANSFER",
-                "timestamp": "2026-02-04T00:56:28.000Z",
-                "fromAddress": "0x3bef2cbc936880C26c8348f38CD32238DEb09210",
-                "toAddress": "0x433779CcB237405C5Cf7955c5664Ca92763fdBA2",
-                "gasPrice": 1000000000,
-                "gas": 150000,
-                "txFee": "0.0003",
-                "value": "0.000000000000000888",
-                "token": "0",
-                "createdAt": "2026-02-04T00:56:34.570Z"
-            },
-            {
-                "id": 67602,
-                "blockhash": "0xda9eefc748f7125959b922535feee9acc440138017536b792fe43ce296690a28",
-                "blocknumber": 4439072,
-                "txhash": "0x60eed828e92a6dd6a0980ea75a878764d1f7b901aca46627b0d8ece7f6f66dc3",
-                "contractAddress": "N/A",
-                "status": "SUCCESS",
-                "type": "COIN_TRANSFER",
-                "timestamp": "2026-02-04T00:56:21.000Z",
-                "fromAddress": "0xc6b4D6B47936832B52CEf98A23Ba4D1E4eDEd66D",
-                "toAddress": "0x433779CcB237405C5Cf7955c5664Ca92763fdBA2",
-                "gasPrice": 1000000000,
-                "gas": 150000,
-                "txFee": "0.0003",
-                "value": "0.000000000000000888",
-                "token": "0",
-                "createdAt": "2026-02-04T00:56:28.263Z"
-            },
-            {
-                "id": 67601,
-                "blockhash": "0x40109a16188424ea9af7a066dd8b4097d41e535eb7570d9c01118dffc6c2f043",
-                "blocknumber": 4439071,
-                "txhash": "0x43ac77b9a7d3ebe9fcb9ef04e0061d37185993c19d295fc2248cea23b1e6d439",
-                "contractAddress": "N/A",
-                "status": "SUCCESS",
-                "type": "COIN_TRANSFER",
-                "timestamp": "2026-02-04T00:56:15.000Z",
-                "fromAddress": "0x129D9364712E32b039C4f07771e469710a168C80",
-                "toAddress": "0x433779CcB237405C5Cf7955c5664Ca92763fdBA2",
-                "gasPrice": 1000000000,
-                "gas": 150000,
-                "txFee": "0.0003",
-                "value": "0.000000000000000888",
-                "token": "0",
-                "createdAt": "2026-02-04T00:56:22.056Z"
-            }
-        ],
-        "nextCursor": 67601,
-        "prevCursor": null,
-        "previous30DaysTrxn": 16567,
-        "activeAccount": 110,
-        "lastPage": 8
-    }
-}
-]]></system-out>
-  </testcase>
-  <testcase name="testGetAllTransactionsLimit6" classname="com.qubetics.tests.TransactionsApiTest" time="0.072">
-    <system-out><![CDATA[Request method:	GET
-Request URI:	https://evm-backend.qubetics.work/qubetics/contracts/all-contracts?limit=10&page=1
+Request method:	GET
+Request URI:	https://evm-backend.qubetics.work/qubetics/transactions/get-all-transactions?limit=6&page=1&order=desc
+Proxy:			<none>
+Request params:	<none>
+Query params:	limit=6
+				page=1
+				order=desc
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://evm-backend.qubetics.work/qubetics/validators/getAllValidators?limit=10&page=1
 Proxy:			<none>
 Request params:	<none>
 Query params:	limit=10
@@ -823,7 +1282,7 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:			<none>
 HTTP/1.1 200 OK
-Date: Wed, 04 Feb 2026 04:35:57 GMT
+Date: Mon, 06 Apr 2026 20:25:49 GMT
 Content-Type: application/json; charset=utf-8
 Transfer-Encoding: chunked
 Connection: keep-alive
@@ -840,189 +1299,27 @@ X-Download-Options: noopen
 X-Frame-Options: SAMEORIGIN
 X-Permitted-Cross-Domain-Policies: none
 X-XSS-Protection: 0
-ETag: W/"d59-3LFeeSAhBLcQV36eKEmVmx9xJ74"
+ETag: W/"1309-F+25UyYSB0rZa4KtNQpCkPIduCk"
 cf-cache-status: DYNAMIC
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ttLyAuHsfVP0vPcp71ejh%2FYV7D2IN5Fspt0Ri4urTr1VuCrjB7o7DaLdX2NgobtxxJz1ikNUyX6D%2FbPlnlbHJ%2FcPT%2FOBGGDF7D3HI0%2FJzCcRJJneoOk%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=DXqlUT9XXQAxn8P8LJNR6k5LESXHzOrAezu1rlPkgE61iwQFSm9yurqlpye%2FOxHSygQFuQx3J4y4i4FTYdL8fOufUEYjKFa8G5UGipmnofaXco89IzcnzZ27h3Goyg1c1ViHWhlazDQjkGQ%3D"}]}
 Content-Encoding: gzip
 Server: cloudflare
-CF-RAY: 9c8776dbef42a6cb-DEL
-
-{
-    "error": false,
-    "message": "transaction fetched successfully",
-    "data": {
-        "count": 59937,
-        "transactions": [
-            {
-                "id": 67610,
-                "blockhash": "0xb38ce14af88269285be6eef4b156303bee7ebf1c5762d4e5a2514a720db1be45",
-                "blocknumber": 4440522,
-                "txhash": "0x3892d6704176dc6ce8534cc2711b4cf12395239bfbdc46a1245c74daec7bdd6a",
-                "contractAddress": "N/A",
-                "status": "SUCCESS",
-                "type": "COIN_TRANSFER",
-                "timestamp": "2026-02-04T03:30:10.000Z",
-                "fromAddress": "0xCDB3684EA93DD34F45E5Ea4c370000130eBCbDA9",
-                "toAddress": "0x66981C10A21d45fDB3189d2802F6F8ba8B9E26C8",
-                "gasPrice": 7,
-                "gas": 21000,
-                "txFee": "0.000000000000147",
-                "value": "100",
-                "token": "0",
-                "createdAt": "2026-02-04T03:30:16.974Z"
-            },
-            {
-                "id": 67609,
-                "blockhash": "0xf894e5557f50a05487228c87033f4245f7707eda038fd0ee6c4d3af8e805c599",
-                "blocknumber": 4440376,
-                "txhash": "0x9d6e4dc8b593ae5997c58f447f2cf614237140a0fc4f1f2a012f34366e92f922",
-                "contractAddress": "N/A",
-                "status": "SUCCESS",
-                "type": "COIN_TRANSFER",
-                "timestamp": "2026-02-04T03:14:46.000Z",
-                "fromAddress": "0xCDB3684EA93DD34F45E5Ea4c370000130eBCbDA9",
-                "toAddress": "0x66981C10A21d45fDB3189d2802F6F8ba8B9E26C8",
-                "gasPrice": 7,
-                "gas": 21000,
-                "txFee": "0.000000000000147",
-                "value": "20",
-                "token": "0",
-                "createdAt": "2026-02-04T03:14:53.276Z"
-            },
-            {
-                "id": 67608,
-                "blockhash": "0xed99da68812d0c9fe827a3ae1defe9ce3ece7d41fea0e02e87c6a42544b2e1c1",
-                "blocknumber": 4439447,
-                "txhash": "0x753ee09215535bdf4fff976de274d99d0bdca461d8da0df0d350c671c1c0bc25",
-                "contractAddress": "N/A",
-                "status": "SUCCESS",
-                "type": "COIN_TRANSFER",
-                "timestamp": "2026-02-04T01:36:02.000Z",
-                "fromAddress": "0xCDB3684EA93DD34F45E5Ea4c370000130eBCbDA9",
-                "toAddress": "0x212a57D5bF07bdfB9E7BaB462D64053D46fcF4dB",
-                "gasPrice": 7,
-                "gas": 21000,
-                "txFee": "0.000000000000147",
-                "value": "500",
-                "token": "0",
-                "createdAt": "2026-02-04T01:36:09.173Z"
-            },
-            {
-                "id": 67607,
-                "blockhash": "0x8f6d204d5a3d70b579f87f333df3908bca603d54b7e4359e18539670baac7907",
-                "blocknumber": 4439444,
-                "txhash": "0xe680b12b74a2cfc07812dafd7823baa34a48fd868a5fa1b2e1eeedf084cb6319",
-                "contractAddress": "N/A",
-                "status": "SUCCESS",
-                "type": "COIN_TRANSFER",
-                "timestamp": "2026-02-04T01:35:43.000Z",
-                "fromAddress": "0xCDB3684EA93DD34F45E5Ea4c370000130eBCbDA9",
-                "toAddress": "0x24FEa8e07D97606146175CEBc92b5f8005F49Bd4",
-                "gasPrice": 7,
-                "gas": 21000,
-                "txFee": "0.000000000000147",
-                "value": "500",
-                "token": "0",
-                "createdAt": "2026-02-04T01:35:50.132Z"
-            },
-            {
-                "id": 67606,
-                "blockhash": "0x6ec83e4a449c0d65a8766ef68fdbdfe81c6022f7bafa226683c4b36ef507ea90",
-                "blocknumber": 4439101,
-                "txhash": "0x6b9d0a385d4ab706542167d188af789b15199c2a63fa55e28f8bad8934e0f1c9",
-                "contractAddress": "N/A",
-                "status": "SUCCESS",
-                "type": "CONTRACT_TRANSFER",
-                "timestamp": "2026-02-04T00:59:24.000Z",
-                "fromAddress": "0x39F741db6bBae75cf56Bd4cfcc12935A5EF8d1C1",
-                "toAddress": "0x0055Ca34A66D962d68A07a3e1BA6d75b9e4cD383",
-                "gasPrice": 1000000000,
-                "gas": 2970757,
-                "txFee": "0.003318418",
-                "value": "0",
-                "token": "0",
-                "createdAt": "2026-02-04T00:59:31.454Z"
-            },
-            {
-                "id": 67605,
-                "blockhash": "0x1af65b3a9fcb0d8969349a3127ff56043394f3434036b683189cb3409e97d602",
-                "blocknumber": 4439075,
-                "txhash": "0x1a4066134eae9e948cee7b2ea49daed77b7ee9e2d9bd3874d3e5749db8448014",
-                "contractAddress": "N/A",
-                "status": "SUCCESS",
-                "type": "COIN_TRANSFER",
-                "timestamp": "2026-02-04T00:56:40.000Z",
-                "fromAddress": "0x88863DD1b6981d5100b76d70992b2A47302492Ff",
-                "toAddress": "0x433779CcB237405C5Cf7955c5664Ca92763fdBA2",
-                "gasPrice": 1000000000,
-                "gas": 150000,
-                "txFee": "0.0003",
-                "value": "0.000000000000000888",
-                "token": "0",
-                "createdAt": "2026-02-04T00:56:47.259Z"
-            }
-        ],
-        "nextCursor": 67605,
-        "prevCursor": null,
-        "previous30DaysTrxn": 16567,
-        "activeAccount": 110,
-        "lastPage": 4
-    }
-}
-]]></system-out>
-  </testcase>
-  <testcase name="testGetAllBlocks" classname="com.qubetics.tests.BlocksApiTest" time="0.016">
-    <system-out><![CDATA[Request method:	GET
-Request URI:	https://evm-backend.qubetics.work/qubetics/explorer/graph/account?interval=7&time=d
-Proxy:			<none>
-Request params:	<none>
-Query params:	interval=7
-				time=d
-Form params:	<none>
-Path params:	<none>
-Headers:		Accept=*/*
-Cookies:		<none>
-Multiparts:		<none>
-Body:			<none>
-HTTP/1.1 200 OK
-Date: Wed, 04 Feb 2026 04:35:57 GMT
-Content-Type: application/json; charset=utf-8
-Transfer-Encoding: chunked
-Connection: keep-alive
-Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-Access-Control-Allow-Origin: *
-Cross-Origin-Opener-Policy: same-origin
-Cross-Origin-Resource-Policy: same-origin
-Origin-Agent-Cluster: ?1
-Referrer-Policy: no-referrer
-Strict-Transport-Security: max-age=15552000; includeSubDomains
-X-Content-Type-Options: nosniff
-X-DNS-Prefetch-Control: off
-X-Download-Options: noopen
-X-Frame-Options: SAMEORIGIN
-X-Permitted-Cross-Domain-Policies: none
-X-XSS-Protection: 0
-ETag: W/"130e-81coeH0jE6hkQb3pDv4128gho6E"
-cf-cache-status: DYNAMIC
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=IL3c0GlCHd%2BEgwPfYHrwmUzFyV935PVEbiO7F516FF6h2FFa3dKFqagI5Q9GKwpZs2H7llCLrKn%2BWx721HsWfr7%2FGw2kPEAZh13AT5r4iOn%2F7x77z%2Bs%3D"}]}
-Content-Encoding: gzip
-Server: cloudflare
-CF-RAY: 9c8776d5e8d5a740-DEL
+CF-RAY: 9e838622ec20a6c3-DEL
 
 {
     "error": false,
     "message": "block fetched successfully",
     "data": {
-        "blockCount": 1999152,
+        "blockCount": 2838036,
         "blocks": [
             {
-                "id": 2011556,
-                "blocknumber": 4441143,
-                "blockhash": "0xb3d7f28dc7beb86e43148b7c7f00dd3a95fa8613d2911e077ae09b2ea4863940",
-                "stateRoot": "0x958c8395264fa6505bef1c3dc99c9d492caa534e9e829778fb93e9ff8abb4a4e",
-                "parentHash": "0xc633454cfb18e5a460cde6f2737356b89019eeec02586449a5c9958853c39466",
+                "id": 2853717,
+                "blocknumber": 5281485,
+                "blockhash": "0xd1dd56b58b6b454a8ba7e7b97153a88f30476412efc588ffcccc5602df771015",
+                "stateRoot": "0xd164e76c876ab007d4f43be9ece0009d6ee135a589222b17a1fc0786fb2c4480",
+                "parentHash": "0x93a48f8fa5699bdff66d11da50dd1b2b2d35b20392c91ad4bf1244a1cbef4061",
                 "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
-                "timestamp": "2026-02-04T04:35:39.000Z",
+                "timestamp": "2026-04-06T20:25:37.000Z",
                 "transactionCount": 0,
                 "nonce": 0,
                 "miner": "0x4B91cA4c1EFE768e626B9CdA3D1bfeb9E16a62CC",
@@ -1031,40 +1328,19 @@ CF-RAY: 9c8776d5e8d5a740-DEL
                 "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
                 "transfer": "0",
                 "deposit": "0",
-                "size": 916,
+                "size": 920,
                 "gasLimit": 10000000,
                 "gasUsed": 0,
-                "createdAt": "2026-02-04T04:35:45.441Z"
+                "createdAt": "2026-04-06T20:25:43.782Z"
             },
             {
-                "id": 2011555,
-                "blocknumber": 4441142,
-                "blockhash": "0xc633454cfb18e5a460cde6f2737356b89019eeec02586449a5c9958853c39466",
-                "stateRoot": "0xac2307e0300e9e66670b6327b046407d6cca0a1829357d963e6ae81bbce5d06f",
-                "parentHash": "0x97dda508f4293c96182e2bc2b9789ad4e8de8012419cecec669f91e35bfec86c",
+                "id": 2853716,
+                "blocknumber": 5281484,
+                "blockhash": "0x93a48f8fa5699bdff66d11da50dd1b2b2d35b20392c91ad4bf1244a1cbef4061",
+                "stateRoot": "0x613a97587026a0610f1abc46dc52e12028aed21378b1b29dabc62a350e4c3e91",
+                "parentHash": "0xbfa678c4f489a67b367489c1c2a2dc5ef6be256b6bca9f8a073e1fd09dba9ae1",
                 "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
-                "timestamp": "2026-02-04T04:35:32.000Z",
-                "transactionCount": 0,
-                "nonce": 0,
-                "miner": "0xCF85De813598BFCD73Ef3834DFb7FA58aFfC28c9",
-                "baseFeePerGas": 7,
-                "receiptsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
-                "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
-                "transfer": "0",
-                "deposit": "0",
-                "size": 921,
-                "gasLimit": 10000000,
-                "gasUsed": 0,
-                "createdAt": "2026-02-04T04:35:39.234Z"
-            },
-            {
-                "id": 2011554,
-                "blocknumber": 4441141,
-                "blockhash": "0x97dda508f4293c96182e2bc2b9789ad4e8de8012419cecec669f91e35bfec86c",
-                "stateRoot": "0x39ea8a70217fde80862826ec6dbb72092c47a6dead5f51dde82f6cbd01d2bf34",
-                "parentHash": "0x6bd01533882052569967d448aa7093ce7d450630fc407df98e43577a85d5af76",
-                "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
-                "timestamp": "2026-02-04T04:35:26.000Z",
+                "timestamp": "2026-04-06T20:25:30.000Z",
                 "transactionCount": 0,
                 "nonce": 0,
                 "miner": "0xb749D7b728E67d6127dE899c4205C5C4886Bc9Cb",
@@ -1076,16 +1352,16 @@ CF-RAY: 9c8776d5e8d5a740-DEL
                 "size": 921,
                 "gasLimit": 10000000,
                 "gasUsed": 0,
-                "createdAt": "2026-02-04T04:35:32.918Z"
+                "createdAt": "2026-04-06T20:25:37.471Z"
             },
             {
-                "id": 2011553,
-                "blocknumber": 4441140,
-                "blockhash": "0x6bd01533882052569967d448aa7093ce7d450630fc407df98e43577a85d5af76",
-                "stateRoot": "0x41e433744f976d0cd9c161cbd02a59bdcff3442ff30f641ce4d2b6603f1ab306",
-                "parentHash": "0x66a51339f51e0e7b033cd5b86072934610b23de9cde452d1a29311ccfa9842b8",
+                "id": 2853715,
+                "blocknumber": 5281483,
+                "blockhash": "0xbfa678c4f489a67b367489c1c2a2dc5ef6be256b6bca9f8a073e1fd09dba9ae1",
+                "stateRoot": "0x08fa3e01300f1c86700109ee298c4dce8cdb0d07499375e533b4d8faa48f9957",
+                "parentHash": "0x66f75b542c7caa90f29c4c0b9157cf96cee2d06da8c74a472fd323cf3aacc6de",
                 "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
-                "timestamp": "2026-02-04T04:35:20.000Z",
+                "timestamp": "2026-04-06T20:25:24.000Z",
                 "transactionCount": 0,
                 "nonce": 0,
                 "miner": "0x4B91cA4c1EFE768e626B9CdA3D1bfeb9E16a62CC",
@@ -1094,40 +1370,19 @@ CF-RAY: 9c8776d5e8d5a740-DEL
                 "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
                 "transfer": "0",
                 "deposit": "0",
-                "size": 917,
-                "gasLimit": 10000000,
-                "gasUsed": 0,
-                "createdAt": "2026-02-04T04:35:26.430Z"
-            },
-            {
-                "id": 2011552,
-                "blocknumber": 4441139,
-                "blockhash": "0x66a51339f51e0e7b033cd5b86072934610b23de9cde452d1a29311ccfa9842b8",
-                "stateRoot": "0x115580895e6b0fbebac543e570658801a6d156c9335a3427b30b958742bb08a3",
-                "parentHash": "0x3adc8ca80fc98a7303be2ed51aee335e87e564972cb5175d29c3b505d4378361",
-                "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
-                "timestamp": "2026-02-04T04:35:13.000Z",
-                "transactionCount": 0,
-                "nonce": 0,
-                "miner": "0xb749D7b728E67d6127dE899c4205C5C4886Bc9Cb",
-                "baseFeePerGas": 7,
-                "receiptsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
-                "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
-                "transfer": "0",
-                "deposit": "0",
                 "size": 921,
                 "gasLimit": 10000000,
                 "gasUsed": 0,
-                "createdAt": "2026-02-04T04:35:20.195Z"
+                "createdAt": "2026-04-06T20:25:31.147Z"
             },
             {
-                "id": 2011551,
-                "blocknumber": 4441138,
-                "blockhash": "0x3adc8ca80fc98a7303be2ed51aee335e87e564972cb5175d29c3b505d4378361",
-                "stateRoot": "0x6e342ac4a246a622ea664edc6d5c8b826157e179473485d60063cbf2f94d53e1",
-                "parentHash": "0xa04407dfb564d255fd4c8b8d6aad669b9d647657dc0ac7a85e61bbc857343cb3",
+                "id": 2853714,
+                "blocknumber": 5281482,
+                "blockhash": "0x66f75b542c7caa90f29c4c0b9157cf96cee2d06da8c74a472fd323cf3aacc6de",
+                "stateRoot": "0x922a3ed2a8acecb261c5a365f0a0d8ba7e22cf3db791c6378aa391de0145522d",
+                "parentHash": "0x508804c78b990b8be1863c49ad12b9acd0f39d7c43a4bc2b16c781c7ce39468b",
                 "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
-                "timestamp": "2026-02-04T04:35:07.000Z",
+                "timestamp": "2026-04-06T20:25:18.000Z",
                 "transactionCount": 0,
                 "nonce": 0,
                 "miner": "0x8f95e2Eac77C0f2dAb13328Eaa964e06AaD19e57",
@@ -1136,22 +1391,75 @@ CF-RAY: 9c8776d5e8d5a740-DEL
                 "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
                 "transfer": "0",
                 "deposit": "0",
+                "size": 920,
+                "gasLimit": 10000000,
+                "gasUsed": 0,
+                "createdAt": "2026-04-06T20:25:24.743Z"
+            },
+            {
+                "id": 2853713,
+                "blocknumber": 5281481,
+                "blockhash": "0x508804c78b990b8be1863c49ad12b9acd0f39d7c43a4bc2b16c781c7ce39468b",
+                "stateRoot": "0xbdd2ee8156bcec1ff70ec39b8d06a61157c80699b191cea53695b142141c0ef8",
+                "parentHash": "0x095023efa1ce36c77e27209eabbdba9ed812e145a3aebf223b335ab3d620ef99",
+                "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+                "timestamp": "2026-04-06T20:25:11.000Z",
+                "transactionCount": 0,
+                "nonce": 0,
+                "miner": "0xb749D7b728E67d6127dE899c4205C5C4886Bc9Cb",
+                "baseFeePerGas": 7,
+                "receiptsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+                "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+                "transfer": "0",
+                "deposit": "0",
                 "size": 921,
                 "gasLimit": 10000000,
                 "gasUsed": 0,
-                "createdAt": "2026-02-04T04:35:13.923Z"
+                "createdAt": "2026-04-06T20:25:18.425Z"
+            },
+            {
+                "id": 2853712,
+                "blocknumber": 5281480,
+                "blockhash": "0x095023efa1ce36c77e27209eabbdba9ed812e145a3aebf223b335ab3d620ef99",
+                "stateRoot": "0x4cc32a3e33029d29d5bc0d104e3e924078a5b2bfc864b0e69e80118e3bd09fac",
+                "parentHash": "0x35c67d38013e4e4288d3955e08a2966b71c1c0aa5fe6e8aa42751f2a94713849",
+                "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+                "timestamp": "2026-04-06T20:25:05.000Z",
+                "transactionCount": 0,
+                "nonce": 0,
+                "miner": "0x4B91cA4c1EFE768e626B9CdA3D1bfeb9E16a62CC",
+                "baseFeePerGas": 7,
+                "receiptsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+                "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+                "transfer": "0",
+                "deposit": "0",
+                "size": 921,
+                "gasLimit": 10000000,
+                "gasUsed": 0,
+                "createdAt": "2026-04-06T20:25:12.128Z"
             }
         ],
-        "nextCursor": "4441138",
-        "prevCursor": "4441143",
+        "nextCursor": "5281480",
+        "prevCursor": null,
         "lastPage": "7"
     }
 }
 ]]></system-out>
   </testcase>
-  <testcase name="testStateSync" classname="com.qubetics.tests.BlocksApiTest" time="0.001">
-    <system-out><![CDATA[HTTP/1.1 200 OK
-Date: Wed, 04 Feb 2026 04:35:57 GMT
+  <testcase name="testStateSync" classname="com.qubetics.tests.BlocksApiTest" time="0.281">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	https://evm-backend.qubetics.work/qubetics/blocks/state-sync
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Mon, 06 Apr 2026 20:25:50 GMT
 Content-Type: application/json; charset=utf-8
 Transfer-Encoding: chunked
 Connection: keep-alive
@@ -1168,12 +1476,12 @@ X-Download-Options: noopen
 X-Frame-Options: SAMEORIGIN
 X-Permitted-Cross-Domain-Policies: none
 X-XSS-Protection: 0
-ETag: W/"171-iqpAaxuzWAJ8WWAhbVr/7g72ppY"
+ETag: W/"15f-co/RvGLeKOs3etS3thbrBtrdOhY"
 cf-cache-status: DYNAMIC
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=VpmBtqwdV%2BDwOoVQdLnXjbaLp0HY9MYdFiBFOTT2aPHO6OxTIlTa0ajTER4188rppCVeRcqNIMUPrITkZ7D7oH9mb8sv7HI6bky%2BN8GknaKLcKUCBjc%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Gmil7pKPYMoCzBodKAkdwPqT7zSpsZ7ONqF2Pb5%2FT9hb1p3tPlMCTgfi2ui5smrXFWChNZ7TNnkt69%2FSSeOSK3yjMa3VsGlwqZqIOXrv9a7kFbjgR3Wn6pvG3wGvYqvHI4RRkGSbo4feIc4%3D"}]}
 Content-Encoding: gzip
 Server: cloudflare
-CF-RAY: 9c8776dbfee63ef1-DEL
+CF-RAY: 9e838626fc391beb-DEL
 
 {
     "error": false,
@@ -1182,18 +1490,17 @@ CF-RAY: 9c8776dbfee63ef1-DEL
         "result": {
             "data": "qubeticsd",
             "version": "0.1.0-dev-12-ga328905",
-            "app_version": "3",
-            "last_block_height": "4441144",
-            "last_block_app_hash": "BaOWR/lBQZd7OBTgNmnlW/bQwUY7an9Xj2t9ycyte+A=",
+            "last_block_height": "5281486",
+            "last_block_app_hash": "5WjexNfOJ5D/KSQZ+eCqqgsphKD6gd7+g0pC0mQfZwk=",
             "rpcServers": "111.119.253.129:26657,166.108.207.21:26657,124.243.187.22:26657,166.108.192.144:26657,166.108.226.181:26657,112.196.81.250:26657"
         }
     }
 }
 ]]></system-out>
   </testcase>
-  <testcase name="testGetAllTokens" classname="com.qubetics.tests.TokensApiTest" time="0.0">
+  <testcase name="testGetAllValidators" classname="com.qubetics.tests.ValidatorsApiTest" time="0.003">
     <system-out><![CDATA[HTTP/1.1 200 OK
-Date: Wed, 04 Feb 2026 04:35:57 GMT
+Date: Mon, 06 Apr 2026 20:25:50 GMT
 Content-Type: application/json; charset=utf-8
 Transfer-Encoding: chunked
 Connection: keep-alive
@@ -1210,235 +1517,12 @@ X-Download-Options: noopen
 X-Frame-Options: SAMEORIGIN
 X-Permitted-Cross-Domain-Policies: none
 X-XSS-Protection: 0
-ETag: W/"1284-hJqrqvK5+CAQ2o/sZOgWCKWYOjE"
+ETag: W/"c95-M1nRJZTmyaDjIwY0fpE56Q0Ad4Y"
 cf-cache-status: DYNAMIC
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Jb7RRx70ykd%2FNsoAk87ZpmNee0hliI5VIFJLl0k8s5l77dZ42bYBPFZoEmENi9zQ5qjdxGkQdzLmfM2K13zEkoZG6CW8jvBKCR9I6dIk58%2BiBWcuC8k%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=OfGELy0qTLcPm1rtQz5Is0TI6CGjlZ3mVUBA3YdXp8glIfcv62M8KTO3Bu1hNHyfhBlfmLK2ZhACExrq%2FBAZoKMsJe7G4IbNoyIVn49uJ%2BCkGEMENKaOnqdC3ADCaC%2FxAyx8hQvZpOrq3%2Bo%3D"}]}
 Content-Encoding: gzip
 Server: cloudflare
-CF-RAY: 9c8776d5edf8baa4-DEL
-
-{
-    "error": false,
-    "message": "Success",
-    "data": {
-        "count": 93,
-        "erc20Count": 93,
-        "tokens": [
-            {
-                "id": 125,
-                "creator": "0x102C61C20eC6a13ee172ae975F8D7E0714Daf4Ee",
-                "decimal": "18",
-                "totalSupply": "123234345434543460",
-                "type": "ERC-20",
-                "tokenName": "MyToken",
-                "tokenSymbol": "MTK",
-                "contractAddress": "0x9824284C0BBA0bFF7EB9E434851C17E1f1264627",
-                "blockHash": "0xb7c58d682abc0add3fbeb5abd5cea824245f762a70d2f1f388573d8d3f57bde1",
-                "blockNumber": 4428919,
-                "createdAt": "2026-02-03T07:00:47.368Z",
-                "updatedAt": "2026-02-03T07:02:16.618Z",
-                "holders": 1,
-                "iconUrl": "",
-                "contractname": ""
-            },
-            {
-                "id": 124,
-                "creator": "0x102C61C20eC6a13ee172ae975F8D7E0714Daf4Ee",
-                "decimal": "18",
-                "totalSupply": "10000000000000000000000000",
-                "type": "ERC-20",
-                "tokenName": "SAHIL",
-                "tokenSymbol": "SAh",
-                "contractAddress": "0x5915D88209F972619912ecD150713b9aCB830552",
-                "blockHash": "0xbbd4da6705eceb68f0235628c404f1124c3c87ec13f2c5b4eb8514b0d1d9af23",
-                "blockNumber": 4378086,
-                "createdAt": "2026-01-30T13:19:03.793Z",
-                "updatedAt": "2026-01-30T13:19:35.480Z",
-                "holders": 1,
-                "iconUrl": "",
-                "contractname": ""
-            },
-            {
-                "id": 123,
-                "creator": "0x102C61C20eC6a13ee172ae975F8D7E0714Daf4Ee",
-                "decimal": "18",
-                "totalSupply": "0",
-                "type": "ERC-20",
-                "tokenName": "SAHIL",
-                "tokenSymbol": "SAh",
-                "contractAddress": "0x1169a7A7De8aA78b50543E0527f24BEf0E337200",
-                "blockHash": "0xb58d468d02501d6f3e3f9705d4aedcafd785acef4eee4d3af7af64ea4cd0631d",
-                "blockNumber": 4359231,
-                "createdAt": "2026-01-29T04:03:04.835Z",
-                "updatedAt": "2026-01-29T04:03:04.835Z",
-                "holders": 1,
-                "iconUrl": "",
-                "contractname": ""
-            },
-            {
-                "id": 122,
-                "creator": "0x102C61C20eC6a13ee172ae975F8D7E0714Daf4Ee",
-                "decimal": "18",
-                "totalSupply": "123432343",
-                "type": "ERC-20",
-                "tokenName": "MyToken",
-                "tokenSymbol": "MTK",
-                "contractAddress": "0xCB9031041740FE2AF9CF388Ec0f989586E1cA699",
-                "blockHash": "0x9af1c5270366437e62a77aeaa53dac582be97c7fccf81ae0b91fc5185e18f0f5",
-                "blockNumber": 4346754,
-                "createdAt": "2026-01-28T06:02:02.097Z",
-                "updatedAt": "2026-01-28T06:02:40.031Z",
-                "holders": 1,
-                "iconUrl": "",
-                "contractname": ""
-            },
-            {
-                "id": 121,
-                "creator": "0x2999e7035D2b67ef48d1A1166e2a4830B6E61553",
-                "decimal": "18",
-                "totalSupply": "1000000000000000000000000",
-                "type": "ERC-20",
-                "tokenName": "USDC",
-                "tokenSymbol": "USDC",
-                "contractAddress": "0x9D71b5046bb5296b171101b2891e132aFa5fC4A6",
-                "blockHash": "0xaa28bc5b1af121304d015648c41e9dd84e3339b0acb302b6f61284022583fa97",
-                "blockNumber": 4337515,
-                "createdAt": "2026-01-27T13:44:53.555Z",
-                "updatedAt": "2026-01-27T13:44:53.555Z",
-                "holders": 1,
-                "iconUrl": "",
-                "contractname": ""
-            },
-            {
-                "id": 120,
-                "creator": "0x102C61C20eC6a13ee172ae975F8D7E0714Daf4Ee",
-                "decimal": "18",
-                "totalSupply": "12343",
-                "type": "ERC-20",
-                "tokenName": "MyToken",
-                "tokenSymbol": "MTK",
-                "contractAddress": "0xd775aC53BaA6fBa92b97be70fAD62d398Bd3C6C3",
-                "blockHash": "0x49eeda489e0c4ae0bba4bf18a02672ec8f7cf5d6f54a275cf792bf11560265cf",
-                "blockNumber": 4335929,
-                "createdAt": "2026-01-27T10:57:00.977Z",
-                "updatedAt": "2026-01-27T10:58:36.116Z",
-                "holders": 1,
-                "iconUrl": "",
-                "contractname": ""
-            },
-            {
-                "id": 119,
-                "creator": "0xeD1D28129B7c852C6Ad59F2cC04eE1A891b1C85F",
-                "decimal": "18",
-                "totalSupply": "0",
-                "type": "ERC-20",
-                "tokenName": "Qubetics Compliant",
-                "tokenSymbol": "QCOMP",
-                "contractAddress": "0x7eaf6dFe039EAbc8a74b2d80739ee79A4D8E6a1E",
-                "blockHash": "0x3c090a250ca5040648aaa2e77a73fefb835c5005cb71edae5264ecf02325b1fb",
-                "blockNumber": 4269355,
-                "createdAt": "2026-01-22T13:35:35.279Z",
-                "updatedAt": "2026-01-22T13:35:35.279Z",
-                "holders": 1,
-                "iconUrl": "",
-                "contractname": ""
-            },
-            {
-                "id": 118,
-                "creator": "0xeD1D28129B7c852C6Ad59F2cC04eE1A891b1C85F",
-                "decimal": "18",
-                "totalSupply": "0",
-                "type": "ERC-20",
-                "tokenName": "Qubetics Security",
-                "tokenSymbol": "QSEC",
-                "contractAddress": "0x651A37e5F7368C9Eb4C40b16A92EdAE3b3d534B0",
-                "blockHash": "0x56487459b0b6bc89491f38e8264b8f449981e6a573c5832d02922c376091ed1b",
-                "blockNumber": 4269354,
-                "createdAt": "2026-01-22T13:35:28.882Z",
-                "updatedAt": "2026-01-22T13:35:28.882Z",
-                "holders": 1,
-                "iconUrl": "",
-                "contractname": ""
-            },
-            {
-                "id": 112,
-                "creator": "0xeD1D28129B7c852C6Ad59F2cC04eE1A891b1C85F",
-                "decimal": "18",
-                "totalSupply": "100000000000000000000000000",
-                "type": "ERC-20",
-                "tokenName": "Qubetics Payable",
-                "tokenSymbol": "QPAY",
-                "contractAddress": "0x9F27C425a798d12e2ce5B2E95e399F91d392B547",
-                "blockHash": "0xdb48e5024b94478fb0fb425b26d6fd9471e96b62b552d5adeea1a1ac84e0e471",
-                "blockNumber": 4269347,
-                "createdAt": "2026-01-22T13:34:44.210Z",
-                "updatedAt": "2026-01-22T13:34:44.210Z",
-                "holders": 1,
-                "iconUrl": "",
-                "contractname": ""
-            },
-            {
-                "id": 111,
-                "creator": "0xeD1D28129B7c852C6Ad59F2cC04eE1A891b1C85F",
-                "decimal": "18",
-                "totalSupply": "100000000000000000000000000",
-                "type": "ERC-20",
-                "tokenName": "Qubetics Callback",
-                "tokenSymbol": "QCALL",
-                "contractAddress": "0xCB693E57d94a5E9e5CD83589C74F7aB4030c2021",
-                "blockHash": "0xf81c31a69cdcc4079cb0b63f8d85876bf107b065ab15674fd69036698b9ed3b0",
-                "blockNumber": 4269346,
-                "createdAt": "2026-01-22T13:34:37.634Z",
-                "updatedAt": "2026-01-22T13:34:37.634Z",
-                "holders": 1,
-                "iconUrl": "",
-                "contractname": ""
-            }
-        ],
-        "nextCursor": 111,
-        "prevCursor": null,
-        "lastPage": 5
-    }
-}
-]]></system-out>
-  </testcase>
-  <testcase name="testGetAllValidators" classname="com.qubetics.tests.ValidatorsApiTest" time="0.009">
-    <system-out><![CDATA[Request method:	GET
-Request URI:	https://evm-backend.qubetics.work/qubetics/explorer/graph/coin-price?interval=7&time=d
-Proxy:			<none>
-Request params:	<none>
-Query params:	interval=7
-				time=d
-Form params:	<none>
-Path params:	<none>
-Headers:		Accept=*/*
-Cookies:		<none>
-Multiparts:		<none>
-Body:			<none>
-HTTP/1.1 200 OK
-Date: Wed, 04 Feb 2026 04:35:57 GMT
-Content-Type: application/json; charset=utf-8
-Transfer-Encoding: chunked
-Connection: keep-alive
-Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-Access-Control-Allow-Origin: *
-Cross-Origin-Opener-Policy: same-origin
-Cross-Origin-Resource-Policy: same-origin
-Origin-Agent-Cluster: ?1
-Referrer-Policy: no-referrer
-Strict-Transport-Security: max-age=15552000; includeSubDomains
-X-Content-Type-Options: nosniff
-X-DNS-Prefetch-Control: off
-X-Download-Options: noopen
-X-Frame-Options: SAMEORIGIN
-X-Permitted-Cross-Domain-Policies: none
-X-XSS-Protection: 0
-ETag: W/"c95-4FNhU83iJqSMgrA0jqcBwIoLYsU"
-cf-cache-status: DYNAMIC
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=1Ts3dBwYlcj%2BQwLGmGE2KyC5l%2B4qCL0%2FUGI43kIs%2FG6HybtKaKrAkf%2BxZPXKgW89p07Qg5lwWnQdsqR1%2Fsk82nPQvhb5Pup%2FI3gjDFOzdxyj66HsChk%3D"}]}
-Content-Encoding: gzip
-Server: cloudflare
-CF-RAY: 9c8776dc0adea7d9-DEL
+CF-RAY: 9e8386266f4ea74e-DEL
 
 {
     "error": false,
@@ -1457,7 +1541,7 @@ CF-RAY: 9c8776dc0adea7d9-DEL
                 "commission": "0.050000000000000000",
                 "delegatorCount": 7,
                 "createdAt": "2025-09-29T13:47:38.902Z",
-                "updatedAt": "2026-02-04T04:29:48.844Z"
+                "updatedAt": "2026-04-06T20:25:08.723Z"
             },
             {
                 "id": 4,
@@ -1469,7 +1553,7 @@ CF-RAY: 9c8776dc0adea7d9-DEL
                 "commission": "0.050000000000000000",
                 "delegatorCount": 5,
                 "createdAt": "2025-09-29T13:47:39.281Z",
-                "updatedAt": "2026-02-04T04:29:48.917Z"
+                "updatedAt": "2026-04-06T20:25:08.791Z"
             },
             {
                 "id": 22,
@@ -1481,7 +1565,7 @@ CF-RAY: 9c8776dc0adea7d9-DEL
                 "commission": "0.100000000000000000",
                 "delegatorCount": 7,
                 "createdAt": "2025-09-29T13:47:44.374Z",
-                "updatedAt": "2026-02-04T04:29:49.614Z"
+                "updatedAt": "2026-04-06T20:25:09.534Z"
             },
             {
                 "id": 3,
@@ -1493,7 +1577,7 @@ CF-RAY: 9c8776dc0adea7d9-DEL
                 "commission": "0.050000000000000000",
                 "delegatorCount": 18,
                 "createdAt": "2025-09-29T13:47:38.953Z",
-                "updatedAt": "2026-02-04T04:29:48.882Z"
+                "updatedAt": "2026-04-06T20:25:08.757Z"
             },
             {
                 "id": 16,
@@ -1505,7 +1589,7 @@ CF-RAY: 9c8776dc0adea7d9-DEL
                 "commission": "0.050000000000000000",
                 "delegatorCount": 26,
                 "createdAt": "2025-09-29T13:47:40.933Z",
-                "updatedAt": "2026-02-04T04:29:49.382Z"
+                "updatedAt": "2026-04-06T20:25:09.325Z"
             },
             {
                 "id": 15,
@@ -1517,7 +1601,7 @@ CF-RAY: 9c8776dc0adea7d9-DEL
                 "commission": "0.070000000000000000",
                 "delegatorCount": 12,
                 "createdAt": "2025-09-29T13:47:40.542Z",
-                "updatedAt": "2026-02-04T04:29:49.342Z"
+                "updatedAt": "2026-04-06T20:25:09.263Z"
             },
             {
                 "id": 17,
@@ -1529,7 +1613,7 @@ CF-RAY: 9c8776dc0adea7d9-DEL
                 "commission": "0.050000000000000000",
                 "delegatorCount": 11,
                 "createdAt": "2025-09-29T13:47:41.721Z",
-                "updatedAt": "2026-02-04T04:29:49.419Z"
+                "updatedAt": "2026-04-06T20:25:09.361Z"
             },
             {
                 "id": 21,
@@ -1541,7 +1625,7 @@ CF-RAY: 9c8776dc0adea7d9-DEL
                 "commission": "0.050000000000000000",
                 "delegatorCount": 8,
                 "createdAt": "2025-09-29T13:47:43.804Z",
-                "updatedAt": "2026-02-04T04:29:49.576Z"
+                "updatedAt": "2026-04-06T20:25:09.500Z"
             },
             {
                 "id": 10,
@@ -1553,7 +1637,7 @@ CF-RAY: 9c8776dc0adea7d9-DEL
                 "commission": "0.050000000000000000",
                 "delegatorCount": 21,
                 "createdAt": "2025-09-29T13:47:39.929Z",
-                "updatedAt": "2026-02-04T04:29:49.140Z"
+                "updatedAt": "2026-04-06T20:25:09.080Z"
             },
             {
                 "id": 7,
@@ -1565,16 +1649,16 @@ CF-RAY: 9c8776dc0adea7d9-DEL
                 "commission": "0.050000000000000000",
                 "delegatorCount": 8,
                 "createdAt": "2025-09-29T13:47:39.453Z",
-                "updatedAt": "2026-02-04T04:29:49.029Z"
+                "updatedAt": "2026-04-06T20:25:08.937Z"
             }
         ]
     }
 }
 ]]></system-out>
   </testcase>
-  <testcase name="testGetAllContracts" classname="com.qubetics.tests.ContractsApiTest" time="0.008">
+  <testcase name="testGetAllContracts" classname="com.qubetics.tests.ContractsApiTest" time="0.006">
     <system-out><![CDATA[Request method:	GET
-Request URI:	https://evm-backend.qubetics.work/qubetics/explorer/graph/coin-transfer?interval=7&time=d
+Request URI:	https://evm-backend.qubetics.work/qubetics/explorer/graph/coin-price?interval=7&time=d
 Proxy:			<none>
 Request params:	<none>
 Query params:	interval=7
@@ -1586,7 +1670,7 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:			<none>
 HTTP/1.1 200 OK
-Date: Wed, 04 Feb 2026 04:35:57 GMT
+Date: Mon, 06 Apr 2026 20:25:50 GMT
 Content-Type: application/json; charset=utf-8
 Transfer-Encoding: chunked
 Connection: keep-alive
@@ -1603,188 +1687,188 @@ X-Download-Options: noopen
 X-Frame-Options: SAMEORIGIN
 X-Permitted-Cross-Domain-Policies: none
 X-XSS-Protection: 0
-ETag: W/"17e2-a7ws4HjLY9aO863n+bMA2CcLwjg"
+ETag: W/"17e4-c6ginLR4UBYb7C9IoiJS7h93X7M"
 cf-cache-status: DYNAMIC
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=XtTj3JHr0EB7Hix98nrv704nV%2Bb3VQlsFIp1wExsOP8EN%2FQ1%2Fq7IpM7jTUo7mzuDGPOpjShIOzCZLn%2FL%2BXKZsdpbEsTgnlFnrDVrfm8M4wJjS4g1sCSSNg%3D%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=H9fxBn2C3SF8q9uyEEHmKBDorS6nusWvX%2FTDLDoP2H%2F9qtokA8uMsoTmIxV3zUuslAFPwhQukIbaqPd3d0MAxoAmRzCZpcKSNDBu7bh37q0yOaJDp2DEh305ujDcpJW8O015culLQOFaQdw%3D"}]}
 Content-Encoding: gzip
 Server: cloudflare
-CF-RAY: 9c8776dd6e032ddf-BOM
+CF-RAY: 9e838628cc8d5ed5-DEL
 
 {
     "error": false,
     "message": "block fetched successfully",
     "data": {
-        "count": 404,
+        "count": 657,
         "contracts": [
             {
-                "id": 404,
-                "creator": "0x102C61C20eC6a13ee172ae975F8D7E0714Daf4Ee",
-                "address": "0x9824284C0BBA0bFF7EB9E434851C17E1f1264627",
-                "blockHash": "0xb7c58d682abc0add3fbeb5abd5cea824245f762a70d2f1f388573d8d3f57bde1",
-                "blockNumber": 4428919,
-                "bytecodeHash": "aa7b5b1bc62ec87fb8011ee088ef986b0b8de2cfee6f8510509013b34829ccdf",
-                "txHash": "0xf9a8ca3eee373e8a140e61dacb6072a35facaa59115bac86c1976326b148d6ea",
-                "timestamp": "2026-02-03T07:00:40.000Z",
-                "contractName": "MyToken",
+                "id": 657,
+                "creator": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "address": "0x33979fdEf0C1F501fF86Fa0E3670Ff26ecf0a43b",
+                "blockHash": "0xe38f23f8c37208df0b8f5b1e7dd35f4963dd184f6628172bf18cc3c9131bf861",
+                "blockNumber": 5280867,
+                "bytecodeHash": "faa502a62176c4913e1dc1b97b2c133b4dc7652ffffe82973d3702f67e5a4156",
+                "txHash": "0x5af44f8b1176ec12b5e5e5af8d98cefc2ebe8614b2b52fa2d6005f5d63dcce5b",
+                "timestamp": "2026-04-06T19:20:29.000Z",
+                "contractName": "",
+                "contractType": "UNKNOWN",
+                "createdAt": "2026-04-06T19:20:36.317Z",
+                "updatedAt": "2026-04-06T20:21:49.547Z",
+                "ContractVerification": null,
+                "tokenName": ""
+            },
+            {
+                "id": 656,
+                "creator": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "address": "0x43EbA4E411760f0E1Bc0b57A083140451eD3fCe9",
+                "blockHash": "0xe77abcd77624b9650d9f1992b2e7889fd5cc490467f4c7c54c2db4ca9a05df15",
+                "blockNumber": 5280825,
+                "bytecodeHash": "faa502a62176c4913e1dc1b97b2c133b4dc7652ffffe82973d3702f67e5a4156",
+                "txHash": "0xd454c1cafc5667ee7122cc65998cda31ef281dcf5fc45eb95f7cfd4b035f6f78",
+                "timestamp": "2026-04-06T19:16:04.000Z",
+                "contractName": "",
+                "contractType": "UNKNOWN",
+                "createdAt": "2026-04-06T19:16:10.963Z",
+                "updatedAt": "2026-04-06T19:16:17.470Z",
+                "ContractVerification": null,
+                "tokenName": ""
+            },
+            {
+                "id": 655,
+                "creator": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "address": "0x53B02AC2A2fD500743D2A6892fbc93eee69d7392",
+                "blockHash": "0x22772732d00852b823beb1fa38595233266197e0ffeb9922deeff1387feadf8f",
+                "blockNumber": 5280777,
+                "bytecodeHash": "533e146cef5e81ecbfc4ece07f45885d94425418c4aec37e54cd19ffabeebbc3",
+                "txHash": "0x9d9381131b19c55652ee2d24392729b332700ff6f6d27307789ab6ecd822ff25",
+                "timestamp": "2026-04-06T19:11:00.000Z",
+                "contractName": "",
+                "contractType": "UNKNOWN",
+                "createdAt": "2026-04-06T19:11:07.057Z",
+                "updatedAt": "2026-04-06T19:11:07.057Z",
+                "ContractVerification": null,
+                "tokenName": ""
+            },
+            {
+                "id": 654,
+                "creator": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "address": "0x25Ee979c5D311CCe65aFB8a85071eB95CEcCe6D0",
+                "blockHash": "0x336c489dcb552ed4f2278aba79d3ab1419d05206270ed453cc557a49fc5190dc",
+                "blockNumber": 5280687,
+                "bytecodeHash": "2073d0e923e9fe9d33869b11ac7e33c0d795d63eff72d17a83ca5d2d37e4e1d3",
+                "txHash": "0x75416f2999529e5bdb316a64fea272c05c8c6acf8990299e28bed11268d50d6e",
+                "timestamp": "2026-04-06T19:01:31.000Z",
+                "contractName": "Qubetics USD",
                 "contractType": "ERC-20",
-                "createdAt": "2026-02-03T07:00:47.342Z",
-                "updatedAt": "2026-02-03T07:02:16.601Z",
+                "createdAt": "2026-04-06T19:01:37.582Z",
+                "updatedAt": "2026-04-06T19:49:22.106Z",
                 "ContractVerification": null,
-                "tokenName": "MyToken"
+                "tokenName": "Qubetics USD"
             },
             {
-                "id": 403,
-                "creator": "0xbac113cebd9CB2fBD2a01B5CBC43D0fC0EBed5e9",
-                "address": "0xf33623FC44bEA5c0DFf4b2d70CD048928D6A8E91",
-                "blockHash": "0x98fe11d02c3a184e64dd40a571654208e3a673519fc9347b22d16ac2b65598c7",
-                "blockNumber": 4416958,
-                "bytecodeHash": "28d634b5ffd57ff41fdd3ecc05628aa598acf5abfa0867cd047c6eaafb5bc96d",
-                "txHash": "0xbb00a1986505e056049d659e2ba9ed18b14695943e685fd88b39e5bcb3af1c0e",
-                "timestamp": "2026-02-02T09:54:02.000Z",
+                "id": 653,
+                "creator": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "address": "0x0206a1278FD859688040368a54430a2df4CdA330",
+                "blockHash": "0xd342726a7e3d4ad54c01fc4b909a20404453d813bea7761ea6772225f568306b",
+                "blockNumber": 5279175,
+                "bytecodeHash": "faa502a62176c4913e1dc1b97b2c133b4dc7652ffffe82973d3702f67e5a4156",
+                "txHash": "0xd1def3dd2961d78853222e0112dcf19246b52252064e5b1c4d20b883c8c1d436",
+                "timestamp": "2026-04-06T16:21:36.000Z",
                 "contractName": "",
                 "contractType": "UNKNOWN",
-                "createdAt": "2026-02-02T09:54:09.074Z",
-                "updatedAt": "2026-02-02T09:54:09.074Z",
+                "createdAt": "2026-04-06T16:21:42.896Z",
+                "updatedAt": "2026-04-06T16:21:49.305Z",
                 "ContractVerification": null,
                 "tokenName": ""
             },
             {
-                "id": 402,
-                "creator": "0x102C61C20eC6a13ee172ae975F8D7E0714Daf4Ee",
-                "address": "0x5915D88209F972619912ecD150713b9aCB830552",
-                "blockHash": "0xbbd4da6705eceb68f0235628c404f1124c3c87ec13f2c5b4eb8514b0d1d9af23",
-                "blockNumber": 4378086,
-                "bytecodeHash": "940d68566c1993c7a2f03207fac4c8e41d684a203870d22b921499159446b796",
-                "txHash": "0x026a3c0412429d075a11af7cbad0798ada27e6788a5fa6b4247962792a676a2a",
-                "timestamp": "2026-01-30T13:18:57.000Z",
-                "contractName": "SAHIL",
-                "contractType": "ERC-20",
-                "createdAt": "2026-01-30T13:19:03.783Z",
-                "updatedAt": "2026-01-30T13:19:35.465Z",
-                "ContractVerification": null,
-                "tokenName": "SAHIL"
-            },
-            {
-                "id": 401,
-                "creator": "0xbac113cebd9CB2fBD2a01B5CBC43D0fC0EBed5e9",
-                "address": "0x390bBeE9A268f273f3F5AF09BB5aE59516dd8327",
-                "blockHash": "0xf0aa7feb3de86696247d212c216ef9d1655cbbb67c70953fc3d2c6c2b4da4175",
-                "blockNumber": 4377599,
-                "bytecodeHash": "6bb368532eda298f752b13bc96975b9be78cdde36f5ce0c63c4a5c2e3590598f",
-                "txHash": "0x516611fcad3f811225295734fc3f25ee48a86501e206d39284f8f45a7995ffb4",
-                "timestamp": "2026-01-30T12:27:22.000Z",
+                "id": 652,
+                "creator": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "address": "0x5135D92D8aAcE44a86640006f24f19aba1CccBB2",
+                "blockHash": "0x863a757411b4b60efbb48eea69c952b8d2460093c3ac5eb23ff98b38bcbdead8",
+                "blockNumber": 5279174,
+                "bytecodeHash": "533e146cef5e81ecbfc4ece07f45885d94425418c4aec37e54cd19ffabeebbc3",
+                "txHash": "0x43028c6d35a118c539ce06654ee2f08b70bb1f7960921cc1911dbbbfd85f523f",
+                "timestamp": "2026-04-06T16:21:29.000Z",
                 "contractName": "",
                 "contractType": "UNKNOWN",
-                "createdAt": "2026-01-30T12:27:29.450Z",
-                "updatedAt": "2026-02-02T07:48:07.842Z",
+                "createdAt": "2026-04-06T16:21:36.650Z",
+                "updatedAt": "2026-04-06T16:21:36.650Z",
                 "ContractVerification": null,
                 "tokenName": ""
             },
             {
-                "id": 400,
-                "creator": "0xbac113cebd9CB2fBD2a01B5CBC43D0fC0EBed5e9",
-                "address": "0x7A313E36C4B2eD46d0Ee0dCa73568A0FC69cE50b",
-                "blockHash": "0x980fc3af7135378e8c25da48bee7865f9d788f35025f94a68e5b0ef4b9619772",
-                "blockNumber": 4377597,
-                "bytecodeHash": "cc4d0dd4e891ca3fd5bccf05bece8a938e10e3141989ea52aff9a6c38c4b4580",
-                "txHash": "0x8c04c0cef7d7438c47bb9cc18d7ca9c38a7816d1ddab21242b06565bbbcff46b",
-                "timestamp": "2026-01-30T12:27:09.000Z",
+                "id": 651,
+                "creator": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "address": "0xFB40F5f79304Ab5404B3C9E776d5A603280d2879",
+                "blockHash": "0xd2a62ff0159b9bb6daf8b09c66060bbab28fe44ed8084f556b38cb3509ebfd0e",
+                "blockNumber": 5278915,
+                "bytecodeHash": "ec3119677af9d5841ffea79507da623f93ce8002ce7dd2b9357417015c494ee3",
+                "txHash": "0x7c31b441d4762bf5c335f7e7fd3d279d773975d93020264b52a627cc06a8ac08",
+                "timestamp": "2026-04-06T15:54:11.000Z",
                 "contractName": "",
                 "contractType": "UNKNOWN",
-                "createdAt": "2026-01-30T12:27:16.505Z",
-                "updatedAt": "2026-01-30T12:27:16.505Z",
+                "createdAt": "2026-04-06T15:54:18.112Z",
+                "updatedAt": "2026-04-06T15:54:24.479Z",
                 "ContractVerification": null,
                 "tokenName": ""
             },
             {
-                "id": 399,
-                "creator": "0xbac113cebd9CB2fBD2a01B5CBC43D0fC0EBed5e9",
-                "address": "0x0055Ca34A66D962d68A07a3e1BA6d75b9e4cD383",
-                "blockHash": "0x2621b66440c61ec34f6097f46e33419764642575f86d7c5ef6c074aabaf7a56f",
-                "blockNumber": 4377586,
-                "bytecodeHash": "6bb368532eda298f752b13bc96975b9be78cdde36f5ce0c63c4a5c2e3590598f",
-                "txHash": "0xfb3765ab1b74e8ae95cafbc63b9e4e3b73db897b8e403e201cd6dc428d2dae4b",
-                "timestamp": "2026-01-30T12:25:59.000Z",
+                "id": 650,
+                "creator": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "address": "0x677bd69bA2f3e867adD2B84565df3A6A4Eaec35A",
+                "blockHash": "0xa7db2fd3773fbbaffca59bf659a6d169758898f91a4a44cc351acb28db87a759",
+                "blockNumber": 5278914,
+                "bytecodeHash": "0ce618eb25b864833bc632ed36a5adc4e21ed5689ff6538504737d846ceb3e0a",
+                "txHash": "0x383eb6a8ee90c9acb8dc09b9ade9d5896eacb5b0b10cbb471a2b13e0a40bee07",
+                "timestamp": "2026-04-06T15:54:05.000Z",
                 "contractName": "",
                 "contractType": "UNKNOWN",
-                "createdAt": "2026-01-30T12:26:05.976Z",
-                "updatedAt": "2026-02-04T00:59:31.588Z",
+                "createdAt": "2026-04-06T15:54:11.966Z",
+                "updatedAt": "2026-04-06T15:54:11.966Z",
                 "ContractVerification": null,
                 "tokenName": ""
             },
             {
-                "id": 398,
-                "creator": "0xbac113cebd9CB2fBD2a01B5CBC43D0fC0EBed5e9",
-                "address": "0x559a12D94dCd47a8fDa1eA45505386C2A79b53b7",
-                "blockHash": "0x7e5ef0a045a752b7ba75d789563cf9b0c20cce254ce9c9f1df1ab22792504aa6",
-                "blockNumber": 4377584,
-                "bytecodeHash": "5d6dbb2348a226e608dc5be8f694294dd25a09697b1b3dfd7d95abdd49907dcb",
-                "txHash": "0x9daa6ae54c9b26a355cd6690b45e9e1f50e9feec4b5a4f6d645e81cc44e342d4",
-                "timestamp": "2026-01-30T12:25:46.000Z",
+                "id": 649,
+                "creator": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "address": "0x1D6f73E8f50E4F486796ab8D1a911c428f1ea21d",
+                "blockHash": "0xb87367d0e091be9499c5bde3f7143f930986c38e5e83e72fd8d430410969e96c",
+                "blockNumber": 5278913,
+                "bytecodeHash": "8c94f680d9f839faab18d8efebaf1e8b0806e6d55070826d959d361497009de0",
+                "txHash": "0xcd88e582d3d9750d9596557f4a9283ca891f92f524e00f72566ad18b3d87cdcc",
+                "timestamp": "2026-04-06T15:53:58.000Z",
                 "contractName": "",
                 "contractType": "UNKNOWN",
-                "createdAt": "2026-01-30T12:25:53.328Z",
-                "updatedAt": "2026-01-30T12:25:53.328Z",
+                "createdAt": "2026-04-06T15:54:05.454Z",
+                "updatedAt": "2026-04-06T15:54:24.622Z",
                 "ContractVerification": null,
                 "tokenName": ""
             },
             {
-                "id": 397,
-                "creator": "0xbac113cebd9CB2fBD2a01B5CBC43D0fC0EBed5e9",
-                "address": "0x910F3c35F090FfDe900AC6191371e8157fE7Ae3B",
-                "blockHash": "0x96eacbf4d697586437860e11a952c889f06223eee4cb2c8c718a535d870144a5",
-                "blockNumber": 4377567,
-                "bytecodeHash": "69339b4f0bf9af79e595275b6b60310ae8a937d1a9b1cec9bdf6b04a303d033b",
-                "txHash": "0x44626bddc997815867677d2f0bba13083f20631470f4ededdf8d2637da30ab3b",
-                "timestamp": "2026-01-30T12:23:59.000Z",
+                "id": 648,
+                "creator": "0xFDf2e95378b01a073bC31b63c53Ea41D500C288F",
+                "address": "0x70385a6122BcCeD8199E4bb5D39A8E292909373d",
+                "blockHash": "0xecc649dd97ed265d71a6728619559736efceb94ae27fec239f09868e758c1bd4",
+                "blockNumber": 5278912,
+                "bytecodeHash": "7f8b033ed910d4696288085d8ace4187788150d9cf5e8ef1aee69b6bf4c25bd3",
+                "txHash": "0x76748fbe459356eabca75af7ec89a97411aba8d4fdf1391e3f39e8ccd8bdb84a",
+                "timestamp": "2026-04-06T15:53:52.000Z",
                 "contractName": "",
                 "contractType": "UNKNOWN",
-                "createdAt": "2026-01-30T12:24:05.910Z",
-                "updatedAt": "2026-01-30T12:24:05.910Z",
-                "ContractVerification": null,
-                "tokenName": ""
-            },
-            {
-                "id": 396,
-                "creator": "0xbac113cebd9CB2fBD2a01B5CBC43D0fC0EBed5e9",
-                "address": "0x433779CcB237405C5Cf7955c5664Ca92763fdBA2",
-                "blockHash": "0xf8099e1113e00e448cebb13c9c15b4a0155f5c6a755ce0c26113238e088608ce",
-                "blockNumber": 4377559,
-                "bytecodeHash": "6bb368532eda298f752b13bc96975b9be78cdde36f5ce0c63c4a5c2e3590598f",
-                "txHash": "0x93a0151e44d690243dc9cdaed53ca5cd5918ad8e76fd434a53b4e7dd73208a11",
-                "timestamp": "2026-01-30T12:23:08.000Z",
-                "contractName": "",
-                "contractType": "UNKNOWN",
-                "createdAt": "2026-01-30T12:23:15.168Z",
-                "updatedAt": "2026-02-02T06:33:11.625Z",
-                "ContractVerification": null,
-                "tokenName": ""
-            },
-            {
-                "id": 395,
-                "creator": "0xbac113cebd9CB2fBD2a01B5CBC43D0fC0EBed5e9",
-                "address": "0x9A06e7A4B7B4b52C58dC6e208e9C234D70bA766E",
-                "blockHash": "0x5b7589dcccf457ccdc6e45aacb7961059926667f29dc7ba830f2402bc8630a6a",
-                "blockNumber": 4377557,
-                "bytecodeHash": "86306539675ddeb576f82fff6f3ba070b15c946f8ffcfdf629e18cf5bee270d7",
-                "txHash": "0x4f11cc9fe839912c525601766fd610e6bb63438595f506fecf98da1771013f4e",
-                "timestamp": "2026-01-30T12:22:56.000Z",
-                "contractName": "",
-                "contractType": "UNKNOWN",
-                "createdAt": "2026-01-30T12:23:03.031Z",
-                "updatedAt": "2026-01-30T12:23:03.031Z",
+                "createdAt": "2026-04-06T15:53:59.116Z",
+                "updatedAt": "2026-04-06T15:53:59.116Z",
                 "ContractVerification": null,
                 "tokenName": ""
             }
         ],
-        "nextCursor": 395,
+        "nextCursor": 648,
         "prevCursor": null,
-        "lastPage": 5,
-        "erc20Count": 93,
+        "lastPage": 8,
+        "erc20Count": 102,
         "erc721Count": 32,
         "erc777Count": 0,
         "erc1155Count": 5,
-        "unknownCount": 274
+        "unknownCount": 518
     }
 }
 ]]></system-out>

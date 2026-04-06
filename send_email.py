@@ -6,6 +6,8 @@ from email.mime.text import MIMEText
 from email.mime.base import MIMEBase
 from email import encoders
 from datetime import datetime
+import json
+import urllib.request
 
 # Configuration
 SMTP_SERVER = "smtp.gmail.com"
@@ -13,6 +15,7 @@ SMTP_PORT = 587
 SENDER_EMAIL = os.getenv("EMAIL_SENDER")
 SENDER_PASSWORD = os.getenv("EMAIL_PASSWORD")
 RECIPIENT_EMAILS = os.getenv("EMAIL_RECIPIENTS")
+GOOGLE_CHAT_WEBHOOK = os.getenv("GOOGLE_CHAT_WEBHOOK")
 PROJECT_NAME = "Qubetics Explorer"
 ENVIRONMENT = "Stage"
 REPORT_PATH = "target/Qubetics_API_Report.html"
@@ -109,5 +112,26 @@ def send_email():
     except Exception as e:
         print(f"Failed to send email: {e}")
 
+def send_gchat_notification():
+    if not GOOGLE_CHAT_WEBHOOK:
+        print("Google Chat Webhook URL not found.")
+        return
+        
+    print("Sending Google Chat notification...")
+    message = {
+        "text": f"🎉 *API Automation Report* 🎉\n\n*Project*: {PROJECT_NAME}\n*Environment*: {ENVIRONMENT}\n*Status*: Execution Completed Successfully\n\nThe detailed HTML execution report has been generated and sent via email."
+    }
+    
+    try:
+        req = urllib.request.Request(GOOGLE_CHAT_WEBHOOK, data=json.dumps(message).encode('utf-8'), headers={'Content-Type': 'application/json'})
+        with urllib.request.urlopen(req) as response:
+            if response.status == 200:
+                print("Google Chat notification sent successfully!")
+            else:
+                print(f"Failed to send Google Chat notification. Status code: {response.status}")
+    except Exception as e:
+        print(f"Error sending Google Chat notification: {e}")
+
 if __name__ == "__main__":
     send_email()
+    send_gchat_notification()

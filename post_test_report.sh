@@ -17,11 +17,7 @@ echo "Report generated at: target/Qubetics_API_Report.html"
 echo "--------------------------------------------------------"
 echo "Sending Email Report..."
 
-# Export Email Credentials
-export EMAIL_SENDER="qa.antier@antiersolutions.com"
-export EMAIL_PASSWORD="hfyeapdjmbkccqst"
-#export EMAIL_RECIPIENTS="mukul.jaiswal@antiersolutions.com,sharma.sahil@antiersolutions.com"
-export EMAIL_RECIPIENTS="mukul.jaiswal@antiersolutions.com"
+# Email and webhook credentials will now be loaded directly from the system or .env file by the python script.
 
 
 # Run Python Email Script

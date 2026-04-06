@@ -1,0 +1,11 @@
+# Ignored directories
+target/
+.allure/
+allure-results/
+.vscode/
+
+# Environment Variables containing sensitive passwords
+.env
+
+# MacOS files
+.DS_Store

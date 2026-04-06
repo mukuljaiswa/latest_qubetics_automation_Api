@@ -2,78 +2,78 @@
 <testng-results ignored="0" total="14" passed="14" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-02-04T10:05:53 IST" name="Qubetics API Automation Suite" finished-at="2026-02-04T10:05:56 IST" duration-ms="3184">
+  <suite started-at="2026-04-07T01:55:47 IST" name="Qubetics API Automation Suite" finished-at="2026-04-07T01:55:51 IST" duration-ms="3604">
     <groups>
     </groups>
-    <test started-at="2026-02-04T10:05:53 IST" name="Explorer Tests" finished-at="2026-02-04T10:05:56 IST" duration-ms="3184">
-      <class name="com.qubetics.tests.ExplorerApiTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qubetics.tests.ExplorerApiTest@2e1792e7]" started-at="2026-02-04T10:05:53 IST" name="setUp" finished-at="2026-02-04T10:05:53 IST" duration-ms="417" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setUp -->
-        <test-method signature="testCurrentTokenPrice()[pri:0, instance:com.qubetics.tests.ExplorerApiTest@2e1792e7]" started-at="2026-02-04T10:05:53 IST" name="testCurrentTokenPrice" description="Verify Current Token Price API" finished-at="2026-02-04T10:05:55 IST" duration-ms="1607" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testCurrentTokenPrice -->
-        <test-method signature="testDashboard()[pri:0, instance:com.qubetics.tests.ExplorerApiTest@2e1792e7]" started-at="2026-02-04T10:05:55 IST" name="testDashboard" description="Verify Dashboard API" finished-at="2026-02-04T10:05:56 IST" duration-ms="590" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testDashboard -->
-        <test-method signature="testGraphAccount()[pri:0, instance:com.qubetics.tests.ExplorerApiTest@2e1792e7]" started-at="2026-02-04T10:05:56 IST" name="testGraphAccount" description="Verify Graph Account API" finished-at="2026-02-04T10:05:56 IST" duration-ms="162" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testGraphAccount -->
-        <test-method signature="testGraphCoinPrice()[pri:0, instance:com.qubetics.tests.ExplorerApiTest@2e1792e7]" started-at="2026-02-04T10:05:56 IST" name="testGraphCoinPrice" description="Verify Graph Coin Price API" finished-at="2026-02-04T10:05:56 IST" duration-ms="279" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testGraphCoinPrice -->
-        <test-method signature="testGraphCoinTransfer()[pri:0, instance:com.qubetics.tests.ExplorerApiTest@2e1792e7]" started-at="2026-02-04T10:05:56 IST" name="testGraphCoinTransfer" description="Verify Graph Coin Transfer API" finished-at="2026-02-04T10:05:56 IST" duration-ms="148" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testGraphCoinTransfer -->
-        <test-method signature="testGraphTPS()[pri:0, instance:com.qubetics.tests.ExplorerApiTest@2e1792e7]" started-at="2026-02-04T10:05:56 IST" name="testGraphTPS" description="Verify Graph TPS API" finished-at="2026-02-04T10:05:56 IST" duration-ms="149" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testGraphTPS -->
-        <test-method signature="testGraphTxFee()[pri:0, instance:com.qubetics.tests.ExplorerApiTest@2e1792e7]" started-at="2026-02-04T10:05:56 IST" name="testGraphTxFee" description="Verify Graph TX Fee API" finished-at="2026-02-04T10:05:56 IST" duration-ms="143" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testGraphTxFee -->
-      </class> <!-- com.qubetics.tests.ExplorerApiTest -->
+    <test started-at="2026-04-07T01:55:47 IST" name="Explorer Tests" finished-at="2026-04-07T01:55:51 IST" duration-ms="3604">
       <class name="com.qubetics.tests.TokensApiTest">
-        <test-method signature="testGetAllTokens()[pri:0, instance:com.qubetics.tests.TokensApiTest@64e1dd11]" started-at="2026-02-04T10:05:53 IST" name="testGetAllTokens" description="Get All Tokens" finished-at="2026-02-04T10:05:56 IST" duration-ms="2276" status="PASS">
+        <test-method signature="testGetAllTokens()[pri:0, instance:com.qubetics.tests.TokensApiTest@54dcbb9f]" started-at="2026-04-07T01:55:47 IST" name="testGetAllTokens" description="Get All Tokens" finished-at="2026-04-07T01:55:49 IST" duration-ms="2216" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testGetAllTokens -->
       </class> <!-- com.qubetics.tests.TokensApiTest -->
+      <class name="com.qubetics.tests.ExplorerApiTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qubetics.tests.ExplorerApiTest@61e45f87]" started-at="2026-04-07T01:55:46 IST" name="setUp" finished-at="2026-04-07T01:55:47 IST" duration-ms="664" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCurrentTokenPrice()[pri:0, instance:com.qubetics.tests.ExplorerApiTest@61e45f87]" started-at="2026-04-07T01:55:47 IST" name="testCurrentTokenPrice" description="Verify Current Token Price API" finished-at="2026-04-07T01:55:49 IST" duration-ms="2207" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCurrentTokenPrice -->
+        <test-method signature="testDashboard()[pri:0, instance:com.qubetics.tests.ExplorerApiTest@61e45f87]" started-at="2026-04-07T01:55:49 IST" name="testDashboard" description="Verify Dashboard API" finished-at="2026-04-07T01:55:50 IST" duration-ms="390" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDashboard -->
+        <test-method signature="testGraphAccount()[pri:0, instance:com.qubetics.tests.ExplorerApiTest@61e45f87]" started-at="2026-04-07T01:55:50 IST" name="testGraphAccount" description="Verify Graph Account API" finished-at="2026-04-07T01:55:50 IST" duration-ms="175" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGraphAccount -->
+        <test-method signature="testGraphCoinPrice()[pri:0, instance:com.qubetics.tests.ExplorerApiTest@61e45f87]" started-at="2026-04-07T01:55:50 IST" name="testGraphCoinPrice" description="Verify Graph Coin Price API" finished-at="2026-04-07T01:55:50 IST" duration-ms="162" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGraphCoinPrice -->
+        <test-method signature="testGraphCoinTransfer()[pri:0, instance:com.qubetics.tests.ExplorerApiTest@61e45f87]" started-at="2026-04-07T01:55:50 IST" name="testGraphCoinTransfer" description="Verify Graph Coin Transfer API" finished-at="2026-04-07T01:55:50 IST" duration-ms="170" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGraphCoinTransfer -->
+        <test-method signature="testGraphTPS()[pri:0, instance:com.qubetics.tests.ExplorerApiTest@61e45f87]" started-at="2026-04-07T01:55:50 IST" name="testGraphTPS" description="Verify Graph TPS API" finished-at="2026-04-07T01:55:50 IST" duration-ms="163" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGraphTPS -->
+        <test-method signature="testGraphTxFee()[pri:0, instance:com.qubetics.tests.ExplorerApiTest@61e45f87]" started-at="2026-04-07T01:55:50 IST" name="testGraphTxFee" description="Verify Graph TX Fee API" finished-at="2026-04-07T01:55:51 IST" duration-ms="185" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGraphTxFee -->
+      </class> <!-- com.qubetics.tests.ExplorerApiTest -->
       <class name="com.qubetics.tests.TransactionsApiTest">
-        <test-method signature="testGetAllTransactionsLimit10()[pri:0, instance:com.qubetics.tests.TransactionsApiTest@4d6f197e]" started-at="2026-02-04T10:05:53 IST" name="testGetAllTransactionsLimit10" description="Get All Transactions with limit 10" finished-at="2026-02-04T10:05:56 IST" duration-ms="2245" status="PASS">
+        <test-method signature="testGetAllTransactionsLimit10()[pri:0, instance:com.qubetics.tests.TransactionsApiTest@3b0ca5e1]" started-at="2026-04-07T01:55:47 IST" name="testGetAllTransactionsLimit10" description="Get All Transactions with limit 10" finished-at="2026-04-07T01:55:49 IST" duration-ms="2216" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testGetAllTransactionsLimit10 -->
-        <test-method signature="testGetAllTransactionsLimit6()[pri:0, instance:com.qubetics.tests.TransactionsApiTest@4d6f197e]" started-at="2026-02-04T10:05:56 IST" name="testGetAllTransactionsLimit6" description="Get All Transactions with limit 6" finished-at="2026-02-04T10:05:56 IST" duration-ms="255" status="PASS">
+        <test-method signature="testGetAllTransactionsLimit6()[pri:0, instance:com.qubetics.tests.TransactionsApiTest@3b0ca5e1]" started-at="2026-04-07T01:55:49 IST" name="testGetAllTransactionsLimit6" description="Get All Transactions with limit 6" finished-at="2026-04-07T01:55:50 IST" duration-ms="404" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testGetAllTransactionsLimit6 -->
       </class> <!-- com.qubetics.tests.TransactionsApiTest -->
       <class name="com.qubetics.tests.ContractsApiTest">
-        <test-method signature="testGetAllContracts()[pri:0, instance:com.qubetics.tests.ContractsApiTest@6999cd39]" started-at="2026-02-04T10:05:56 IST" name="testGetAllContracts" description="Get All Contracts" finished-at="2026-02-04T10:05:56 IST" duration-ms="279" status="PASS">
+        <test-method signature="testGetAllContracts()[pri:0, instance:com.qubetics.tests.ContractsApiTest@2a037324]" started-at="2026-04-07T01:55:50 IST" name="testGetAllContracts" description="Get All Contracts" finished-at="2026-04-07T01:55:50 IST" duration-ms="215" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testGetAllContracts -->
       </class> <!-- com.qubetics.tests.ContractsApiTest -->
       <class name="com.qubetics.tests.ValidatorsApiTest">
-        <test-method signature="testGetAllValidators()[pri:0, instance:com.qubetics.tests.ValidatorsApiTest@5c089b2f]" started-at="2026-02-04T10:05:56 IST" name="testGetAllValidators" description="Get All Validators" finished-at="2026-02-04T10:05:56 IST" duration-ms="155" status="PASS">
+        <test-method signature="testGetAllValidators()[pri:0, instance:com.qubetics.tests.ValidatorsApiTest@74fef3f7]" started-at="2026-04-07T01:55:49 IST" name="testGetAllValidators" description="Get All Validators" finished-at="2026-04-07T01:55:50 IST" duration-ms="370" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testGetAllValidators -->
       </class> <!-- com.qubetics.tests.ValidatorsApiTest -->
       <class name="com.qubetics.tests.BlocksApiTest">
-        <test-method signature="testGetAllBlocks()[pri:0, instance:com.qubetics.tests.BlocksApiTest@6ef7623]" started-at="2026-02-04T10:05:53 IST" name="testGetAllBlocks" description="Get All Blocks" finished-at="2026-02-04T10:05:56 IST" duration-ms="2275" status="PASS">
+        <test-method signature="testGetAllBlocks()[pri:0, instance:com.qubetics.tests.BlocksApiTest@5bb3131b]" started-at="2026-04-07T01:55:47 IST" name="testGetAllBlocks" description="Get All Blocks" finished-at="2026-04-07T01:55:49 IST" duration-ms="2378" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testGetAllBlocks -->
-        <test-method signature="testStateSync()[pri:0, instance:com.qubetics.tests.BlocksApiTest@6ef7623]" started-at="2026-02-04T10:05:56 IST" name="testStateSync" description="Verify State Sync" finished-at="2026-02-04T10:05:56 IST" duration-ms="157" status="PASS">
+        <test-method signature="testStateSync()[pri:0, instance:com.qubetics.tests.BlocksApiTest@5bb3131b]" started-at="2026-04-07T01:55:49 IST" name="testStateSync" description="Verify State Sync" finished-at="2026-04-07T01:55:50 IST" duration-ms="280" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testStateSync -->
